@@ -1,298 +1,146 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:ns0="http://purl.org/rss/1.0/modules/content/" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>联合早报 RSS</title><link>https://www.zaobao.com.sg</link><description>联合早报新闻 RSS</description><language>zh-CN</language><lastBuildDate>Sat, 19 Dec 2026 08:11:48 +0000</lastBuildDate><item><title>三天内两涉偷衣 七旬妇助警调查</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178671</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178671</guid><pubDate>Sat, 19 Dec 2026 15:56:00 +0000</pubDate><category>最新</category><description>七旬妇疑在宏茂桥坊偷走一件价值35元的衣服，两天后又出现在同一摊位，遭店员当面对质。店员指妇女起初矢口否认，直到看了闭路电视画面才认账。警方到场调查。</description><ns0:encoded>七旬妇疑在宏茂桥坊偷走一件价值35元的衣服，两天后又出现在同一摊位，遭店员当面对质。店员指妇女起初矢口否认，直到看了闭路电视画面才认账。警方到场调查。</ns0:encoded></item><item><title>输球后凌晨伦敦泡夜店 波切蒂诺：已约谈拉什福德</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178438</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178438</guid><pubDate>Sat, 19 Dec 2026 15:52:00 +0000</pubDate><category>最新</category><description>（曼彻斯特综合电）在曼联（Manchester United）前锋拉什福德（Marcus Rashford）于球队输给水晶宫（Crystal Palace）后被发现在伦敦夜间外出上夜店，主帅波切蒂诺（Pochettino）表示已经就此与他进行会谈。</description><ns0:encoded>（曼彻斯特综合电）在曼联（Manchester United）前锋拉什福德（Marcus Rashford）于球队输给水晶宫（Crystal Palace）后被发现在伦敦夜间外出上夜店，主帅波切蒂诺（Pochettino）表示已经就此与他进行会谈。</ns0:encoded></item><item><title>偷喝雇主两瓶威士忌 女佣被炒才东窗事发</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178632</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178632</guid><pubDate>Sat, 19 Dec 2026 15:50:00 +0000</pubDate><category>最新</category><description>女佣偷走雇主家里两瓶超过700元的威士忌，喝光一瓶，另一瓶喝一半藏书桌下，雇主解雇她时，才揭发威士忌被偷。</description><ns0:encoded>女佣偷走雇主家里两瓶超过700元的威士忌，喝光一瓶，另一瓶喝一半藏书桌下，雇主解雇她时，才揭发威士忌被偷。</ns0:encoded></item><item><title>45岁本地男子涉翻墙 闯入明才园民宅</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178621</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178621</guid><pubDate>Sat, 19 Dec 2026 15:46:00 +0000</pubDate><category>最新</category><description>45岁本地男子涉嫌翻墙闯入明才园民宅，企图破门行窃，被警方当场逮捕。警方强调，这起案件与武吉知马近期窃案无关。</description><ns0:encoded>45岁本地男子涉嫌翻墙闯入明才园民宅，企图破门行窃，被警方当场逮捕。警方强调，这起案件与武吉知马近期窃案无关。</ns0:encoded></item><item><title>《沙丘3》下周中国首映礼取消</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178588</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178588</guid><pubDate>Sat, 19 Dec 2026 15:40:00 +0000</pubDate><category>最新</category><description>科幻史诗电影《沙丘3》上映计划陷入不确定性，原定下周举行的中国首映礼及相关观影活动已经取消。此前，电影服装设计师在访谈中提到，电影男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关。</description><ns0:encoded>科幻史诗电影《沙丘3》上映计划陷入不确定性，原定下周举行的中国首映礼及相关观影活动已经取消。此前，电影服装设计师在访谈中提到，电影男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关。</ns0:encoded></item><item><title>美国联邦航空局拟让AI接管部分空管工作</title><link>https://www.zaobao.com.sg/news/world/story20261219-10178559</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10178559</guid><pubDate>Sat, 19 Dec 2026 15:40:00 +0000</pubDate><category>最新</category><description>美国媒体报道，美国联邦航空管理局正在推动由人工智能接管部分目前由人类空中交通管制员承担的职责。
+<rss xmlns:ns0="http://purl.org/rss/1.0/modules/content/" version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>联合早报 RSS</title><link>https://www.zaobao.com.sg</link><description>联合早报新闻 RSS</description><language>zh-CN</language><lastBuildDate>Sat, 19 Dec 2026 14:25:19 +0000</lastBuildDate><item><title>哈马斯高官批艾森科特公然无视加沙停火协议</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179790</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179790</guid><pubDate>Sat, 19 Dec 2026 22:15:00 +0000</pubDate><category>最新</category><description>以色列新任总理艾森科特声称以军将在加沙地带停留很长一段时间后，哈马斯一名高级官员指责他公然无视加沙停火协议。</description><ns0:encoded>以色列新任总理艾森科特声称以军将在加沙地带停留很长一段时间后，哈马斯一名高级官员指责他公然无视加沙停火协议。</ns0:encoded></item><item><title>中国开始允许大学师生合规访问谷歌等被封网站</title><link>https://www.zaobao.com.sg/news/china/story20261219-10179655</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10179655</guid><pubDate>Sat, 19 Dec 2026 22:10:00 +0000</pubDate><category>最新</category><description>中国正在全国高校快速推广允许师生合规访问谷歌、维基百科等被封网站的服务，以解决学术界的信息获取和国际交流障碍。使用前提是实名登记并下载特定软件，凸显官方试图在开放与管制之间寻求微妙平衡。</description><ns0:encoded>中国正在全国高校快速推广允许师生合规访问谷歌、维基百科等被封网站的服务，以解决学术界的信息获取和国际交流障碍。使用前提是实名登记并下载特定软件，凸显官方试图在开放与管制之间寻求微妙平衡。</ns0:encoded></item><item><title>柏林圣诞市集恐袭10周年 默茨誓言全力确保安全</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179741</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179741</guid><pubDate>Sat, 19 Dec 2026 21:50:00 +0000</pubDate><category>最新</category><description>德国柏林圣诞市集遭遇恐怖袭击10周年之际，德国总理默茨向这起事件中的13名遇难者致哀，并誓言将竭尽全力确保圣诞市集的安全。</description><ns0:encoded>德国柏林圣诞市集遭遇恐怖袭击10周年之际，德国总理默茨向这起事件中的13名遇难者致哀，并誓言将竭尽全力确保圣诞市集的安全。</ns0:encoded></item><item><title>中国延长对美韩欧进口合成橡胶征收反倾销税五年</title><link>https://www.zaobao.com.sg/news/china/story20261219-10179649</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10179649</guid><pubDate>Sat, 19 Dec 2026 21:30:00 +0000</pubDate><category>最新</category><description>中国官方公告，将延长对美国、韩国、欧盟进口合成橡胶征收反倾销税五年。
 
-据路透社报道，《纽约时报》星期五（12月18日）引述匿名官员及近期一次会议的记录，率先报道这个消息。
+中国商务部星期六（12月19日）在官网公告，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。
 
-据报道，联邦航空局局长贝德福德（Bryan Bedford）希望推动的这项举措，目前尚处于初期阶段，还没有明确的实施时间表。
+商务部裁定，如果终止反倾销措施，原产于美国、韩国和欧盟的进口三元乙丙橡胶对中国的倾销可能继续或再度发生，对中国三元乙丙橡胶产业造成的损害可能继续或再度发生，因此建议国务院关税税则委员会继续实施反倾销措施。
 
-不过，联邦航空局已在今年9月，在华盛顿地区开始使用一套以人工智能辅助空中交通管理的软件系统。这套名为“空域、航线与轨迹战略管理”（SMART）的系统，通过分析航空公司时刻表、天气、机场容量、空域状况及运营限制，预测交通流量并识别潜在冲突。
+中国国务院关税税则委员会根据商务部建议作出决定，自星期天（12月20日）起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税，实施期限为五年。税率与2020年裁决保持一致。
 
-这套工具已于11月10日在全美范围内部署，但遭到了20多名众议院民主党人的反对，他们对系统的部署表示严重关切。
+中国商务部2020年12月18日公告，自同年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶征收反倾销税五年，美国公司税率为214.9%至222.0%，韩国公司12.5%至24.5%，欧盟公司14.7%至31.7%。
 
-报道称，联邦航空局空中交通部门副主管威尔班克斯（Chris Wilbanks）在11月的一次会议上告诉员工，联邦航空局打算超越初步实验阶段，允许AI在高空指挥飞机，人类监督员则仅作为“例外控制”（control by exception）之用。
+商务部去年12月19日公告，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用的反倾销措施，发起期终复审调查。
 
-《纽约时报》引述了解会议情况的现任和前任政府官员报道，就在那次会议召开前不久，两名经验丰富的官员，因为对AI的实施进度表示担忧而被免职。
+上述调查去年12月20日开始，应在今年12月20日前结束。在调查期间，商务部继续以上述税率对上述进口商品征收反倾销税。
 
-联邦航空局发言人沃尔登（Hannah Walden）在一份声明中表示，联邦航空局将AI工具视为协助空管员的潜在资产，只有在确认安全后的情况下才会扩大使用。
+三元乙丙橡胶可广泛用于汽车部件、建筑用防水材料、电线电缆护套等领域。</description><ns0:encoded>中国官方公告，将延长对美国、韩国、欧盟进口合成橡胶征收反倾销税五年。
 
-她也补充说，有关计划用AI取代空管员的报道并不属实。</description><ns0:encoded>美国媒体报道，美国联邦航空管理局正在推动由人工智能接管部分目前由人类空中交通管制员承担的职责。
+中国商务部星期六（12月19日）在官网公告，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用反倾销措施的期终复审裁定。
 
-据路透社报道，《纽约时报》星期五（12月18日）引述匿名官员及近期一次会议的记录，率先报道这个消息。
+商务部裁定，如果终止反倾销措施，原产于美国、韩国和欧盟的进口三元乙丙橡胶对中国的倾销可能继续或再度发生，对中国三元乙丙橡胶产业造成的损害可能继续或再度发生，因此建议国务院关税税则委员会继续实施反倾销措施。
 
-据报道，联邦航空局局长贝德福德（Bryan Bedford）希望推动的这项举措，目前尚处于初期阶段，还没有明确的实施时间表。
+中国国务院关税税则委员会根据商务部建议作出决定，自星期天（12月20日）起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税，实施期限为五年。税率与2020年裁决保持一致。
 
-不过，联邦航空局已在今年9月，在华盛顿地区开始使用一套以人工智能辅助空中交通管理的软件系统。这套名为“空域、航线与轨迹战略管理”（SMART）的系统，通过分析航空公司时刻表、天气、机场容量、空域状况及运营限制，预测交通流量并识别潜在冲突。
+中国商务部2020年12月18日公告，自同年12月20日起，对原产于美国、韩国和欧盟的进口三元乙丙橡胶征收反倾销税五年，美国公司税率为214.9%至222.0%，韩国公司12.5%至24.5%，欧盟公司14.7%至31.7%。
 
-这套工具已于11月10日在全美范围内部署，但遭到了20多名众议院民主党人的反对，他们对系统的部署表示严重关切。
+商务部去年12月19日公告，对原产于美国、韩国和欧盟的进口三元乙丙橡胶所适用的反倾销措施，发起期终复审调查。
 
-报道称，联邦航空局空中交通部门副主管威尔班克斯（Chris Wilbanks）在11月的一次会议上告诉员工，联邦航空局打算超越初步实验阶段，允许AI在高空指挥飞机，人类监督员则仅作为“例外控制”（control by exception）之用。
+上述调查去年12月20日开始，应在今年12月20日前结束。在调查期间，商务部继续以上述税率对上述进口商品征收反倾销税。
 
-《纽约时报》引述了解会议情况的现任和前任政府官员报道，就在那次会议召开前不久，两名经验丰富的官员，因为对AI的实施进度表示担忧而被免职。
+三元乙丙橡胶可广泛用于汽车部件、建筑用防水材料、电线电缆护套等领域。</ns0:encoded></item><item><title>特朗普威胁若难解900亿美元贸易逆差 或从韩国全面撤军</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179284</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179284</guid><pubDate>Sat, 19 Dec 2026 21:28:00 +0000</pubDate><category>最新</category><description>美国总统特朗普与韩国总统李在明举行第四次峰会，首次将贸易逆差与驻韩美军问题挂钩，直言若无法解决贸易失衡问题，美国可能从韩国撤军。分析认为，特朗普意在以撤军为谈判筹码，迫使韩国在经贸和防务领域作出更多让步。</description><ns0:encoded>美国总统特朗普与韩国总统李在明举行第四次峰会，首次将贸易逆差与驻韩美军问题挂钩，直言若无法解决贸易失衡问题，美国可能从韩国撤军。分析认为，特朗普意在以撤军为谈判筹码，迫使韩国在经贸和防务领域作出更多让步。</ns0:encoded></item><item><title>美国扩大出口管制实体清单 Aolani等多13家新加坡公司列入</title><link>https://www.zaobao.com.sg/finance/singapore/story20261219-10179626</link><guid isPermaLink="true">https://www.zaobao.com.sg/finance/singapore/story20261219-10179626</guid><pubDate>Sat, 19 Dec 2026 21:26:00 +0000</pubDate><category>最新</category><description>美国进一步扩大出口管制实体清单（Entity List），将47个实体列入名单，其中包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。</description><ns0:encoded>美国进一步扩大出口管制实体清单（Entity List），将47个实体列入名单，其中包括13家新加坡公司，以及超速国际（Megaspeed）在印度尼西亚的关联公司。</ns0:encoded></item><item><title>金马仑菜价受雨季冲击涨两成 新加坡巴刹菜贩薄利留客</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178552</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178552</guid><pubDate>Sat, 19 Dec 2026 21:10:00 +0000</pubDate><category>最新</category><description>年底雨季影响收成，加上中国入冬后减少蔬果出口，马来西亚主要蔬菜产区金马仑高原近期部分菜价上涨。受访本地巴刹菜贩反映，尽管部分金马仑蔬菜的进货价上涨两成，他们没有跟着涨价，宁可自行吸收成本、薄利经营，也要留住熟客。也有蔬菜进口商认为，金马仑菜价已有回落迹象，对此并不担忧。</description><ns0:encoded>年底雨季影响收成，加上中国入冬后减少蔬果出口，马来西亚主要蔬菜产区金马仑高原近期部分菜价上涨。受访本地巴刹菜贩反映，尽管部分金马仑蔬菜的进货价上涨两成，他们没有跟着涨价，宁可自行吸收成本、薄利经营，也要留住熟客。也有蔬菜进口商认为，金马仑菜价已有回落迹象，对此并不担忧。</ns0:encoded></item><item><title>防圣诞前示威演变成骚乱 法国全国部署7万警力</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179574</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179574</guid><pubDate>Sat, 19 Dec 2026 21:05:00 +0000</pubDate><category>最新</category><description>在圣诞节前最后一个购物周末来临之际，法国当局星期六（12月19日）在全国部署约7万名警力，严防示威活动再次演变成暴力冲突与打砸抢事件。</description><ns0:encoded>在圣诞节前最后一个购物周末来临之际，法国当局星期六（12月19日）在全国部署约7万名警力，严防示威活动再次演变成暴力冲突与打砸抢事件。</ns0:encoded></item><item><title>美法院下令60天内更新系统 向小进口商退还非法征收关税</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179508</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179508</guid><pubDate>Sat, 19 Dec 2026 20:58:00 +0000</pubDate><category>最新</category><description>（威尔明顿综合电）美国国际贸易法院下令特朗普政府更新退款程序，向此前未能获得关税退款的小型进口商退还可能高达数十亿美元的款项。</description><ns0:encoded>（威尔明顿综合电）美国国际贸易法院下令特朗普政府更新退款程序，向此前未能获得关税退款的小型进口商退还可能高达数十亿美元的款项。</ns0:encoded></item><item><title>【红蚂蚁】数码工具太方便 人们是否已失去“线下生存能力”？</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178470</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178470</guid><pubDate>Sat, 19 Dec 2026 20:52:00 +0000</pubDate><category>最新</category><description>红蚂蚁最近在网上看到一篇文章。
 
-联邦航空局发言人沃尔登（Hannah Walden）在一份声明中表示，联邦航空局将AI工具视为协助空管员的潜在资产，只有在确认安全后的情况下才会扩大使用。
+其中提到：所谓的90后，其实是非常特殊的一代，这代人经历过没有智能手机的童年，成年后又迎来了互联网、社交媒体，以及各种数码工具井喷式发展的年代。
 
-她也补充说，有关计划用AI取代空管员的报道并不属实。</ns0:encoded></item><item><title>不满全美转播设付费门槛 美议员促国际足联交代Netflix世界杯交易</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178384</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178384</guid><pubDate>Sat, 19 Dec 2026 15:40:00 +0000</pubDate><category>最新</category><description>（洛杉矶路透电）三名美国国会议员星期六（12月19日）要求国际足联（FIFA）说明，为何将2030年和2034年男足世界杯的美国转播权，授予收费串流平台Netflix。</description><ns0:encoded>（洛杉矶路透电）三名美国国会议员星期六（12月19日）要求国际足联（FIFA）说明，为何将2030年和2034年男足世界杯的美国转播权，授予收费串流平台Netflix。</ns0:encoded></item><item><title>三四米长竿路边“收割”芒果 兀兰男子引居民两极反应</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10176402</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10176402</guid><pubDate>Sat, 19 Dec 2026 15:21:00 +0000</pubDate><category>最新</category><description>一根三四米长的自制金属长竿伸向路边芒果树，男子在兀兰“收割”树上芒果，引来居民两极反应：有人笑称帮路人除隐患，有人质疑“不许采为何种”。市镇理事会提醒，擅自采摘公共区域果实属违法，园艺团队会在果实成熟后采摘分发给居民。</description><ns0:encoded>一根三四米长的自制金属长竿伸向路边芒果树，男子在兀兰“收割”树上芒果，引来居民两极反应：有人笑称帮路人除隐患，有人质疑“不许采为何种”。市镇理事会提醒，擅自采摘公共区域果实属违法，园艺团队会在果实成熟后采摘分发给居民。</ns0:encoded></item><item><title>拜仁德甲2比0击败不来梅 终结各赛事两连败欢度圣诞</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178371</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178371</guid><pubDate>Sat, 19 Dec 2026 15:16:00 +0000</pubDate><category>最新</category><description>（慕尼黑路透电）凭借迪亚斯（Diaz）和乌帕梅卡诺（Upamecano）的进球，拜仁慕尼黑（Bayern Munich）新加坡时间星期六（12月19日）凌晨在德甲联赛主场以2比0击败威德不来梅（Werder Bremen），以一场胜利迎来冬歇期。</description><ns0:encoded>（慕尼黑路透电）凭借迪亚斯（Diaz）和乌帕梅卡诺（Upamecano）的进球，拜仁慕尼黑（Bayern Munich）新加坡时间星期六（12月19日）凌晨在德甲联赛主场以2比0击败威德不来梅（Werder Bremen），以一场胜利迎来冬歇期。</ns0:encoded></item><item><title>中国发布中外联合军事训练条例 加强与外军联演全流程管理</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178314</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178314</guid><pubDate>Sat, 19 Dec 2026 15:15:00 +0000</pubDate><category>最新</category><description>中国军方与外国军队经常举行联演联训，官方最新发布《中外联合军事训练条例》，重点围绕中外联合军事训练工作的筹划准备、组织实施等环节，规范程序方法，加强全流程管理。</description><ns0:encoded>中国军方与外国军队经常举行联演联训，官方最新发布《中外联合军事训练条例》，重点围绕中外联合军事训练工作的筹划准备、组织实施等环节，规范程序方法，加强全流程管理。</ns0:encoded></item><item><title>阿末扎希驳斥巫统图走后门指控 暗讽安华自乱阵脚推卸责任</title><link>https://www.zaobao.com.sg/news/sea/story20261219-10178397</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sea/story20261219-10178397</guid><pubDate>Sat, 19 Dec 2026 14:53:00 +0000</pubDate><category>最新</category><description>马来西亚副首相阿末扎希说，把国民阵线及巫统牵扯进企图推翻联邦政府的“戳穿屋顶”夺权行动是毫无根据且毫无道理的，并指任何人特别是政府领导人不应轻易听信传言。</description><ns0:encoded>马来西亚副首相阿末扎希说，把国民阵线及巫统牵扯进企图推翻联邦政府的“戳穿屋顶”夺权行动是毫无根据且毫无道理的，并指任何人特别是政府领导人不应轻易听信传言。</ns0:encoded></item><item><title>又有驻冲绳美军涉酒驾 被日本警方逮捕</title><link>https://www.zaobao.com.sg/news/world/story20261219-10178396</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10178396</guid><pubDate>Sat, 19 Dec 2026 14:51:00 +0000</pubDate><category>最新</category><description>又有一名驻日本冲绳美军涉嫌酒后驾驶，被当地警方逮捕。12月以来，已有至少两名驻冲绳美军因涉嫌酒驾被捕。</description><ns0:encoded>又有一名驻日本冲绳美军涉嫌酒后驾驶，被当地警方逮捕。12月以来，已有至少两名驻冲绳美军因涉嫌酒驾被捕。</ns0:encoded></item><item><title>榜鹅历史走道第二段开放 地下壁画封存百年记忆</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178076</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178076</guid><pubDate>Sat, 19 Dec 2026 14:45:00 +0000</pubDate><category>最新</category><description>新加坡最早的动物园之一，近百年前就坐落在今天的榜鹅数码园区内；孟加拉虎“阿帕伊”（Apay）踏过的土地，未来或许会留下机器人的“足迹”。昔日的旧榜鹅路陆续改造为历史步道，第二段走道开放的首个星期六，有不少公众步行或骑脚踏车来感受穿插在高楼间的绿意。</description><ns0:encoded>新加坡最早的动物园之一，近百年前就坐落在今天的榜鹅数码园区内；孟加拉虎“阿帕伊”（Apay）踏过的土地，未来或许会留下机器人的“足迹”。昔日的旧榜鹅路陆续改造为历史步道，第二段走道开放的首个星期六，有不少公众步行或骑脚踏车来感受穿插在高楼间的绿意。</ns0:encoded></item><item><title>港澳特首明起赴北京述职</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178369</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178369</guid><pubDate>Sat, 19 Dec 2026 14:41:00 +0000</pubDate><category>最新</category><description>香港特首李家超和澳门特首岑浩辉将从星期天（12月20日）起到北京述职。这将是李家超上任以来，第五次赴京述职。</description><ns0:encoded>香港特首李家超和澳门特首岑浩辉将从星期天（12月20日）起到北京述职。这将是李家超上任以来，第五次赴京述职。</ns0:encoded></item><item><title>疑遭“投放死老鼠” 小贩商会报警</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178364</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178364</guid><pubDate>Sat, 19 Dec 2026 14:40:00 +0000</pubDate><category>最新</category><description>小贩中心遭指控桌上有死老鼠，小贩商会调查闭路电视画面后，怀疑有人蓄意“投放死老鼠”，最终决定报警处理，以查明真相。</description><ns0:encoded>小贩中心遭指控桌上有死老鼠，小贩商会调查闭路电视画面后，怀疑有人蓄意“投放死老鼠”，最终决定报警处理，以查明真相。</ns0:encoded></item><item><title>盛港居民诉频被蚊叮咬 当局加强灭蚊见效</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178339</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178339</guid><pubDate>Sat, 19 Dec 2026 14:31:00 +0000</pubDate><category>最新</category><description>烟霾期间还饱受蚊虫叮咬之苦，不少盛港居民向议员大吐苦水，并猜测是否因附近施工所造成。议员受访时说，施工处并未发现蚊虫滋生，和各当局联手展开灭蚊行动后，情况已改善。</description><ns0:encoded>烟霾期间还饱受蚊虫叮咬之苦，不少盛港居民向议员大吐苦水，并猜测是否因附近施工所造成。议员受访时说，施工处并未发现蚊虫滋生，和各当局联手展开灭蚊行动后，情况已改善。</ns0:encoded></item><item><title>中汽协吁行业企业坚持长期主义 也请消费者信任企业</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178296</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178296</guid><pubDate>Sat, 19 Dec 2026 14:31:00 +0000</pubDate><category>最新</category><description>中国高端汽车品牌尊界刹车踏板支架断裂事件官方调查结果出炉后，中国汽车工业协会呼吁行业企业坚持长期主义、安全为本的价值理念，也“请消费者放心，并信任我们的企业”。</description><ns0:encoded>中国高端汽车品牌尊界刹车踏板支架断裂事件官方调查结果出炉后，中国汽车工业协会呼吁行业企业坚持长期主义、安全为本的价值理念，也“请消费者放心，并信任我们的企业”。</ns0:encoded></item><item><title>抢女游客万元财物 狮城男吃牢饭</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178330</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178330</guid><pubDate>Sat, 19 Dec 2026 14:30:00 +0000</pubDate><category>最新</category><description>46岁狮城男搭讪中国女游客，带她换钱、找酒店，却趁她走累后托他提包时，拎着装有8000元现金的古驰包逃跑，最终被两名路人制伏，如今换来牢狱之灾。</description><ns0:encoded>46岁狮城男搭讪中国女游客，带她换钱、找酒店，却趁她走累后托他提包时，拎着装有8000元现金的古驰包逃跑，最终被两名路人制伏，如今换来牢狱之灾。</ns0:encoded></item><item><title>少女马尔代夫遇难 父母难释怀 手机平板每日充电</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178311</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178311</guid><pubDate>Sat, 19 Dec 2026 14:22:00 +0000</pubDate><category>最新</category><description>15岁少女随校到马尔代夫考察，浮潜时不幸身亡。两年后，父母出席好友女儿的婚礼，才意识自己仍难以释怀。如今女儿房间的摆设依旧，连她的手机和平板电脑也每日充电，仿佛一切如常。</description><ns0:encoded>15岁少女随校到马尔代夫考察，浮潜时不幸身亡。两年后，父母出席好友女儿的婚礼，才意识自己仍难以释怀。如今女儿房间的摆设依旧，连她的手机和平板电脑也每日充电，仿佛一切如常。</ns0:encoded></item><item><title>美媒：前葡萄牙主帅马丁内斯将接掌美国男足</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178283</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178283</guid><pubDate>Sat, 19 Dec 2026 14:19:00 +0000</pubDate><category>最新</category><description>（洛杉矶法新电）据美国媒体星期五（12月18日）报道，前葡萄牙及比利时队主教练罗伯托·马丁内斯（Roberto Martinez）将接替离任的毛里西奥·波切蒂诺（Mauricio Pochettino），成为美国男足国家队的新任主帅。</description><ns0:encoded>（洛杉矶法新电）据美国媒体星期五（12月18日）报道，前葡萄牙及比利时队主教练罗伯托·马丁内斯（Roberto Martinez）将接替离任的毛里西奥·波切蒂诺（Mauricio Pochettino），成为美国男足国家队的新任主帅。</ns0:encoded></item><item><title>华联企业以5340万元收购康威医疗27.4%股权</title><link>https://www.zaobao.com.sg/finance/singapore/story20261219-10178278</link><guid isPermaLink="true">https://www.zaobao.com.sg/finance/singapore/story20261219-10178278</guid><pubDate>Sat, 19 Dec 2026 14:13:00 +0000</pubDate><category>最新</category><description>房地产与医疗保健集团华联企业（OUE Limited）星期五（12月18日）宣布，将以约5340万元收购康威医疗集团（Healthway Medical Corporation）的27.4%股权。</description><ns0:encoded>房地产与医疗保健集团华联企业（OUE Limited）星期五（12月18日）宣布，将以约5340万元收购康威医疗集团（Healthway Medical Corporation）的27.4%股权。</ns0:encoded></item><item><title>缅甸南部发生4.7级地震 尚无人员伤亡报告</title><link>https://www.zaobao.com.sg/news/sea/story20261219-10178198</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sea/story20261219-10178198</guid><pubDate>Sat, 19 Dec 2026 13:37:00 +0000</pubDate><category>最新</category><description>缅甸南部星期六（12月19日）发生4.7级地震，最大城市仰光震感明显，官方尚未发布人员伤亡报告。
+照这么说，生涯轨迹纵横线下与线上的90后，理应能在两种模式间切换自如，游刃有余。
 
-新华社报道，根据缅甸气象和水文局消息，缅甸当地时间星期六上午10时30分（新加坡时间中午12时）发生4.7级地震。
+但作为一名90后，红蚂蚁难免汗颜，早已习惯数码化便利的自己，一旦失去手机和各种线上服务，在现实生活中，究竟还剩下多少把日子过好的能力？
 
-震中位于伊洛瓦底省马乌宾镇附近，震源深度10公里。缅甸官方尚未发布人员伤亡和财产损失报告。
+而这种能力，在 网络安全 威胁频传、甚至已开始影响到人们日常生活的今天，显得愈发重要。
 
-地震发生时，距震中数十公里的仰光震感明显，尤其在高层建筑内。
+新西兰政府近日发出预警，建议当地人民在家中备妥三天的生活必需品，包括食物、卫生纸，并备好现金在手。
 
-缅甸中部实皆省曾于2025年3月28日发生7.7级大地震，实皆省、曼德勒省、首都内比都等地建筑与桥梁受损严重，5400多人遇难。</description><ns0:encoded>缅甸南部星期六（12月19日）发生4.7级地震，最大城市仰光震感明显，官方尚未发布人员伤亡报告。
+当地中央银行也建议公众在不同银行开设第二个账户，以应对全球日益加剧的网络安全威胁。
 
-新华社报道，根据缅甸气象和水文局消息，缅甸当地时间星期六上午10时30分（新加坡时间中午12时）发生4.7级地震。
+在这之前，英国政府也曾于10月发出类似警告。
 
-震中位于伊洛瓦底省马乌宾镇附近，震源深度10公里。缅甸官方尚未发布人员伤亡和财产损失报告。
+网袭不再限于信息外泄 关键基础服务有瘫痪风险
 
-地震发生时，距震中数十公里的仰光震感明显，尤其在高层建筑内。
+这显示，最近越来越频繁的网络袭击，已不仅限于某机构或平台被入侵，导致用户信息外泄。反之，还可能进一步导致关键基础服务的中断，使人们生活大受影响。
 
-缅甸中部实皆省曾于2025年3月28日发生7.7级大地震，实皆省、曼德勒省、首都内比都等地建筑与桥梁受损严重，5400多人遇难。</ns0:encoded></item><item><title>绕过国会审查 白宫批准60亿美元对以色列军售</title><link>https://www.zaobao.com.sg/news/world/story20261219-10178184</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10178184</guid><pubDate>Sat, 19 Dec 2026 13:36:00 +0000</pubDate><category>最新</category><description>美国民主党参议员透露，白宫已绕过国会对军售的审查程序，批准向以色列出售价值60亿美元（约78亿新元）的武器。</description><ns0:encoded>美国民主党参议员透露，白宫已绕过国会对军售的审查程序，批准向以色列出售价值60亿美元（约78亿新元）的武器。</ns0:encoded></item><item><title>不落实“党委领导下的校长负责制” 南华大学原校长张灼华被开除公职</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177592</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177592</guid><pubDate>Sat, 19 Dec 2026 13:30:00 +0000</pubDate><category>最新</category><description>今年7月落马的湖南政协原副主席、南华大学原校长张灼华案再有进展，被开除公职并移送司法。他被指不落实“党委领导下的校长负责制”，违规引进和任用高校人才，搞权色、钱色交易等。</description><ns0:encoded>今年7月落马的湖南政协原副主席、南华大学原校长张灼华案再有进展，被开除公职并移送司法。他被指不落实“党委领导下的校长负责制”，违规引进和任用高校人才，搞权色、钱色交易等。</ns0:encoded></item><item><title>受美国管制的英伟达先进晶片究竟如何走私到中国？</title><link>https://www.zaobao.com.sg/news/world/story20261219-10178148</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10178148</guid><pubDate>Sat, 19 Dec 2026 13:23:00 +0000</pubDate><category>最新</category><description>面对越来越多证据显示中国企业绕过美国出口管制取得英伟达先进晶片，英伟达首席执行长黄仁勋终于不再否认。彭博社引述美国国会12月1日听证会的官方记录报道，多年来一直宣称晶片走私不存在、后来又淡化其重要性的黄仁勋，当天坦承这是一个“复杂的问题”。</description><ns0:encoded>面对越来越多证据显示中国企业绕过美国出口管制取得英伟达先进晶片，英伟达首席执行长黄仁勋终于不再否认。彭博社引述美国国会12月1日听证会的官方记录报道，多年来一直宣称晶片走私不存在、后来又淡化其重要性的黄仁勋，当天坦承这是一个“复杂的问题”。</ns0:encoded></item><item><title>海南航空开通新航线 新加坡飞往山西太原市每周四趟</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178100</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178100</guid><pubDate>Sat, 19 Dec 2026 13:21:00 +0000</pubDate><category>最新</category><description>海南航空已从12月11日起，开通新加坡往返中国山西省太原市的航线，航班经由海口，每周飞行四趟。
+今年10月和11月，法国、比利时、芬兰等欧洲国家的超市，就疑似被黑客入侵系统，冷藏柜和冷冻柜温度被远程调高，导致食品变质，商家被迫丢弃大量存货。
 
-樟宜机场集团星期六（19日）在脸书贴文宣布新航线，航班客机是海南航空的波音737 MAX 8客机。
+即使未必和网络袭击有关，许多线上服务也可能因各种因素而陷入停摆。
 
-太原是山西省省会，拥有超过2500年历史，以丰富的历史文化遗产和古建筑闻名，也是探索山西传统文化和品尝当地特色美食的旅游胜地。</description><ns0:encoded>海南航空已从12月11日起，开通新加坡往返中国山西省太原市的航线，航班经由海口，每周飞行四趟。
+2023年10月，星展银行和花旗银行同时在一个周末发生大规模服务中断事故，导致不少本地民众无法使用电子支付，也没办法刷卡。更糟的是，平日习惯使用电子支付，身上没有备妥现金的民众，当天也无法从提款机取款，变相过上了身无分文的一天。
 
-樟宜机场集团星期六（19日）在脸书贴文宣布新航线，航班客机是海南航空的波音737 MAX 8客机。
+之后，严重程度不一的类似服务中断事故，近几年也断断续续发生了几次。
 
-太原是山西省省会，拥有超过2500年历史，以丰富的历史文化遗产和古建筑闻名，也是探索山西传统文化和品尝当地特色美食的旅游胜地。</ns0:encoded></item><item><title>银丰金融网络遭入侵 正调查个资是否外泄</title><link>https://www.zaobao.com.sg/finance/singapore/story20261219-10178154</link><guid isPermaLink="true">https://www.zaobao.com.sg/finance/singapore/story20261219-10178154</guid><pubDate>Sat, 19 Dec 2026 13:19:00 +0000</pubDate><category>最新</category><description>新加坡又发生一起网络安全事件。经营典当行的主板上市公司银丰金融（MoneyMax）遭网络入侵，它已隔离有关伺服机并加强控制访问，业务运营估计“未受重大影响”，目前正在调查个人资料是否泄漏。</description><ns0:encoded>新加坡又发生一起网络安全事件。经营典当行的主板上市公司银丰金融（MoneyMax）遭网络入侵，它已隔离有关伺服机并加强控制访问，业务运营估计“未受重大影响”，目前正在调查个人资料是否泄漏。</ns0:encoded></item><item><title>日本关西经济界代表团明起访华</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177812</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177812</guid><pubDate>Sat, 19 Dec 2026 13:02:00 +0000</pubDate><category>最新</category><description>在中日关系仍陷僵局的背景下，日本关西经济界代表团明起访问北京。
+数码科技的便利，正让各国人民越来越依赖相关工具，无论是电子支付，抑或是维系社会运转的关键基础设施，都大幅仰赖数码科技，一旦系统瘫痪，社会便有可能陷入停摆。
 
-据日本共同社报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于星期天（12月20日）至下星期二（22日）访问北京。
+或许我们该自问，一旦哪天全面断网，线上服务一夕之间崩溃，我们是否还有能力如常生活？
 
-报道称，在日中关系冷却的背景下，日本经济界正试图在政治之外寻找展开对话的突破口，“能否实现与中国共产党重要人物的会面成为焦点”。
+在断网情况下，遇到紧急状况，我们是否知道该如何求救和应对；需要联系亲人时，又是否记得他们的联络号码；电子钱包失效，我们手边又是否有足够傍身的现金？
 
-访华团规模约80人，由关经联会长松本正义（住友电工董事长）和大商主席鸟井信吾（三得利控股副董事长）共同担任团长。关西经济同友会以及京都、神户的商工会议所高层也计划参加。
+对年纪较“资深”，30岁以上的群体而言，或许还有二三十年前不依赖数码科技的经验可以参考，尽管很多人或许也和红蚂蚁一样，早在数码当道的时代里，丧失了“线下生存能力”。
 
-松本正义15日受访时说：“中国有很多日本企业的工厂，双方是无法切割的关系。想要表达的是希望让经济界仍能像以往一样开展活动。”
+但对较“资浅”的年轻和年幼一代而言，他们却不曾经历过纯粹的“线下”日子，一旦发生“线上瘫痪”，冲击无疑来得更加猛烈。
 
-据报道，日本关西经济界在历史上与中国联系深厚。自1971年中日邦交正常化之前起，已累计八次派遣访华团。
+对各国政府而言，如何确保在大规模网络崩溃时，关键基础设施仍能照常运转，是重要课题。对个人而言，确保自己在数码工具停摆时，仍能正常过日子，同样是当务之急。
 
-日本首相高市早苗去年11月发表“台湾有事”相关言论后，中日关系跌入低谷，两国政府间对话陷入停滞。</description><ns0:encoded>在中日关系仍陷僵局的背景下，日本关西经济界代表团明起访问北京。
+某种程度的返璞归真，例如保留现金功能、确保人们熟记重要紧急联络号码，甚至是在突发状况下，拥有不依赖网络资讯进行应对的能力，尽管未必符合经济效益，但在人工智能进一步放大网安威胁的当下，恐怕更凸显其必要性。</description><ns0:encoded>红蚂蚁最近在网上看到一篇文章。
 
-据日本共同社报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于星期天（12月20日）至下星期二（22日）访问北京。
+其中提到：所谓的90后，其实是非常特殊的一代，这代人经历过没有智能手机的童年，成年后又迎来了互联网、社交媒体，以及各种数码工具井喷式发展的年代。
 
-报道称，在日中关系冷却的背景下，日本经济界正试图在政治之外寻找展开对话的突破口，“能否实现与中国共产党重要人物的会面成为焦点”。
+照这么说，生涯轨迹纵横线下与线上的90后，理应能在两种模式间切换自如，游刃有余。
 
-访华团规模约80人，由关经联会长松本正义（住友电工董事长）和大商主席鸟井信吾（三得利控股副董事长）共同担任团长。关西经济同友会以及京都、神户的商工会议所高层也计划参加。
+但作为一名90后，红蚂蚁难免汗颜，早已习惯数码化便利的自己，一旦失去手机和各种线上服务，在现实生活中，究竟还剩下多少把日子过好的能力？
 
-松本正义15日受访时说：“中国有很多日本企业的工厂，双方是无法切割的关系。想要表达的是希望让经济界仍能像以往一样开展活动。”
+而这种能力，在 网络安全 威胁频传、甚至已开始影响到人们日常生活的今天，显得愈发重要。
 
-据报道，日本关西经济界在历史上与中国联系深厚。自1971年中日邦交正常化之前起，已累计八次派遣访华团。
+新西兰政府近日发出预警，建议当地人民在家中备妥三天的生活必需品，包括食物、卫生纸，并备好现金在手。
 
-日本首相高市早苗去年11月发表“台湾有事”相关言论后，中日关系跌入低谷，两国政府间对话陷入停滞。</ns0:encoded></item><item><title>中国国务院食安办等四部门约谈哈尔滨政府主要负责人</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177626</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177626</guid><pubDate>Sat, 19 Dec 2026 12:35:00 +0000</pubDate><category>最新</category><description>针对黑龙江哈尔滨市濒死病猪非法屠宰销售事件，中国国务院食安办等四部门约谈哈尔滨政府主要负责人。黑龙江省委常委会会议也强调，要以最严格的监管、最严肃的问责，全面排查整治食品安全全链条各环节风险隐患。</description><ns0:encoded>针对黑龙江哈尔滨市濒死病猪非法屠宰销售事件，中国国务院食安办等四部门约谈哈尔滨政府主要负责人。黑龙江省委常委会会议也强调，要以最严格的监管、最严肃的问责，全面排查整治食品安全全链条各环节风险隐患。</ns0:encoded></item><item><title>中国林草局官网不见局长刘国洪资料</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178002</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178002</guid><pubDate>Sat, 19 Dec 2026 12:03:00 +0000</pubDate><category>最新</category><description>中国国家林业和草原局官网“领导专区”栏目最新信息显示，已找不到局长刘国洪的资料。
+当地中央银行也建议公众在不同银行开设第二个账户，以应对全球日益加剧的网络安全威胁。
 
-截至星期六（12月19日）早上，“领导专区”栏目展示了五名副局长等官员的信息，但不见刘国洪的资料。百度百科信息则显示，刘国洪已不再担任国家林业和草原局局长。
+在这之前，英国政府也曾于10月发出类似警告。
 
-官方尚未公布关于刘国洪的最新信息。
+网袭不再限于信息外泄 关键基础服务有瘫痪风险
 
-公开资料显示，刘国洪今年60岁，曾任自然资源部耕地保护监督司司长，自然资源部国土空间规划局局长，自然资源部总工程师，自然资源部党组成员、副部长等职。
+这显示，最近越来越频繁的网络袭击，已不仅限于某机构或平台被入侵，导致用户信息外泄。反之，还可能进一步导致关键基础服务的中断，使人们生活大受影响。
 
-刘国洪2025年1月出任国家林业和草原局（国家公园管理局）中共党组书记、局长，2026年7月出任自然资源部党组书记，但不到半年后中共中央组织部有关负责人宣布，海南副省长巴特尔接替刘国洪，出任自然资源部中共党组书记。</description><ns0:encoded>中国国家林业和草原局官网“领导专区”栏目最新信息显示，已找不到局长刘国洪的资料。
+今年10月和11月，法国、比利时、芬兰等欧洲国家的超市，就疑似被黑客入侵系统，冷藏柜和冷冻柜温度被远程调高，导致食品变质，商家被迫丢弃大量存货。
 
-截至星期六（12月19日）早上，“领导专区”栏目展示了五名副局长等官员的信息，但不见刘国洪的资料。百度百科信息则显示，刘国洪已不再担任国家林业和草原局局长。
+即使未必和网络袭击有关，许多线上服务也可能因各种因素而陷入停摆。
 
-官方尚未公布关于刘国洪的最新信息。
+2023年10月，星展银行和花旗银行同时在一个周末发生大规模服务中断事故，导致不少本地民众无法使用电子支付，也没办法刷卡。更糟的是，平日习惯使用电子支付，身上没有备妥现金的民众，当天也无法从提款机取款，变相过上了身无分文的一天。
 
-公开资料显示，刘国洪今年60岁，曾任自然资源部耕地保护监督司司长，自然资源部国土空间规划局局长，自然资源部总工程师，自然资源部党组成员、副部长等职。
+之后，严重程度不一的类似服务中断事故，近几年也断断续续发生了几次。
 
-刘国洪2025年1月出任国家林业和草原局（国家公园管理局）中共党组书记、局长，2026年7月出任自然资源部党组书记，但不到半年后中共中央组织部有关负责人宣布，海南副省长巴特尔接替刘国洪，出任自然资源部中共党组书记。</ns0:encoded></item><item><title>樟宜机场三个搭客大厦转机区设饮料瓶罐回收机 方便出境旅客归还瓶罐</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10177542</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10177542</guid><pubDate>Sat, 19 Dec 2026 11:16:00 +0000</pubDate><category>新加坡</category><description>樟宜机场第一、第二和第三搭客大厦的转机区域已设有饮料瓶罐退费制的回收机，方便旅客在出境时归还饮料容器。</description><ns0:encoded>樟宜机场第一、第二和第三搭客大厦的转机区域已设有饮料瓶罐退费制的回收机，方便旅客在出境时归还饮料容器。</ns0:encoded></item><item><title>Anthropic加强Claude保障措施 限制预训练研究</title><link>https://www.zaobao.com.sg/news/world/story20261219-10177753</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10177753</guid><pubDate>Sat, 19 Dec 2026 11:11:00 +0000</pubDate><category>最新</category><description>美国人工智能（AI）巨头Anthropic说，会加强对AI研究领域使用公司旗下AI助手Claude的各项保障措施；在公司下一代大语言模型Opus中，会禁止进行与“预训练”相关的研究，从而防止AI技术出现难以控制的快速演进。</description><ns0:encoded>美国人工智能（AI）巨头Anthropic说，会加强对AI研究领域使用公司旗下AI助手Claude的各项保障措施；在公司下一代大语言模型Opus中，会禁止进行与“预训练”相关的研究，从而防止AI技术出现难以控制的快速演进。</ns0:encoded></item><item><title>官方发布尊界V800调查结果 制造商召回超2.5万辆汽车</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177758</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177758</guid><pubDate>Sat, 19 Dec 2026 11:09:00 +0000</pubDate><category>最新</category><description>中国高端汽车品牌尊界早前陷入刹车踏板支架断裂争议，官方调查结果出炉，通报指涉事支架结构强度设计存在问题。制造商也决定召回超过2万5300辆尊界汽车，以更换制动踏板总成。</description><ns0:encoded>中国高端汽车品牌尊界早前陷入刹车踏板支架断裂争议，官方调查结果出炉，通报指涉事支架结构强度设计存在问题。制造商也决定召回超过2万5300辆尊界汽车，以更换制动踏板总成。</ns0:encoded></item><item><title>我国首架F-35B战机交付 空军明年在美国展开飞行训练</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10177646</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10177646</guid><pubDate>Sat, 19 Dec 2026 10:55:00 +0000</pubDate><category>新加坡</category><description>印有我国狮头标志的首架F-35B型隐形战机如期在美国出厂，并交付新加坡空军部队。空军明年将在美国展开这款第五代战机的飞行训练。</description><ns0:encoded>印有我国狮头标志的首架F-35B型隐形战机如期在美国出厂，并交付新加坡空军部队。空军明年将在美国展开这款第五代战机的飞行训练。</ns0:encoded></item><item><title>服饰设计灵感与达赖有关 《沙丘3》上映计划据报陷入不确定性</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177595</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177595</guid><pubDate>Sat, 19 Dec 2026 10:23:00 +0000</pubDate><category>最新</category><description>原订12月31日在中国上映的科幻史诗电影《沙丘3》（Dune: Part Three），一些超前点映场次突传取消。有发行方称，上映计划陷入不确定性。此前，电影服装设计师在访谈中提到，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关。</description><ns0:encoded>原订12月31日在中国上映的科幻史诗电影《沙丘3》（Dune: Part Three），一些超前点映场次突传取消。有发行方称，上映计划陷入不确定性。此前，电影服装设计师在访谈中提到，男主角的服饰设计灵感来源与西藏精神领袖达赖喇嘛有关。</ns0:encoded></item><item><title>骑脚踏车上班途中疑过斑马线被撞 30岁男子昏迷 家属急寻目击者</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10175235</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10175235</guid><pubDate>Sat, 19 Dec 2026 10:14:00 +0000</pubDate><category>新加坡</category><description>30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。他接受头部手术后，目前仍在加护病房留医，尚未脱离危险。家属急寻目击者，盼还原事发经过。</description><ns0:encoded>30岁男子早上骑脚踏车上班，疑在过斑马线时与电单车相撞，重伤昏迷送院。他接受头部手术后，目前仍在加护病房留医，尚未脱离危险。家属急寻目击者，盼还原事发经过。</ns0:encoded></item><item><title>特朗普：卢特尼克与贝森特已解决对华晶片出口分歧</title><link>https://www.zaobao.com.sg/news/world/story20261219-10177540</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10177540</guid><pubDate>Sat, 19 Dec 2026 10:12:00 +0000</pubDate><category>最新</category><description>美国总统特朗普说，商务部长卢特尼克与财政部长贝森特已会晤，并解决了双方在对华出口英伟达高端晶片限制问题上的分歧。</description><ns0:encoded>美国总统特朗普说，商务部长卢特尼克与财政部长贝森特已会晤，并解决了双方在对华出口英伟达高端晶片限制问题上的分歧。</ns0:encoded></item><item><title>英伟达董事会：获美政府官员保证黄仁勋无国安风险后才复职</title><link>https://www.zaobao.com.sg/news/world/story20261219-10177493</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10177493</guid><pubDate>Sat, 19 Dec 2026 10:09:00 +0000</pubDate><category>最新</category><description>英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行长。
+数码科技的便利，正让各国人民越来越依赖相关工具，无论是电子支付，抑或是维系社会运转的关键基础设施，都大幅仰赖数码科技，一旦系统瘫痪，社会便有可能陷入停摆。
 
-路透社报道，英伟达董事会在日期为12月16日的信件中，阐明这一情况。
+或许我们该自问，一旦哪天全面断网，线上服务一夕之间崩溃，我们是否还有能力如常生活？
 
-黄仁勋因婚外情和出轨对象之一黄乐疑为中国间谍的丑闻，一度辞去英伟达首席执行长职务，但不久后官复原职。此事在人工智能（AI）产业界和美国政界引发震动。
+在断网情况下，遇到紧急状况，我们是否知道该如何求救和应对；需要联系亲人时，又是否记得他们的联络号码；电子钱包失效，我们手边又是否有足够傍身的现金？
 
-英伟达目前面临联邦和州层面的调查。
+对年纪较“资深”，30岁以上的群体而言，或许还有二三十年前不依赖数码科技的经验可以参考，尽管很多人或许也和红蚂蚁一样，早在数码当道的时代里，丧失了“线下生存能力”。
 
-上述信函写给美国民主党参议员布克（Cory Booker）。信中说，在11月12日至16日期间，英伟达部分董事会成员和代表曾就国家安全和经济安全问题，与多名高级官员沟通，其中包括国家情报总监克莱顿（Jay Clayton）和财政部长贝森特。
+但对较“资浅”的年轻和年幼一代而言，他们却不曾经历过纯粹的“线下”日子，一旦发生“线上瘫痪”，冲击无疑来得更加猛烈。
 
-黄仁勋11月12日离任，英伟达董事会主席琼斯曾在11月17日表明，在独立调查尚未结束的情况下，公司无意让黄仁勋回归。
+对各国政府而言，如何确保在大规模网络崩溃时，关键基础设施仍能照常运转，是重要课题。对个人而言，确保自己在数码工具停摆时，仍能正常过日子，同样是当务之急。
 
-贝森特还在11月15日声称，英伟达需要从公司外部寻找新的首席执行长。
+某种程度的返璞归真，例如保留现金功能、确保人们熟记重要紧急联络号码，甚至是在突发状况下，拥有不依赖网络资讯进行应对的能力，尽管未必符合经济效益，但在人工智能进一步放大网安威胁的当下，恐怕更凸显其必要性。</ns0:encoded></item><item><title>昔日英超双雄今朝排名首尾 曼联赴酋长球场面临严峻保级考验</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10179337</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10179337</guid><pubDate>Sat, 19 Dec 2026 20:41:00 +0000</pubDate><category>最新</category><description>昔日为英超冠军争得“你死我活”的阿申纳（Arsenal）和曼联（Manchester United），如今前者为卫冕而战，后者却得为保级苦苦挣扎。两队新加坡时间星期一（12月21日）凌晨在酋长球场的交锋，甚至可能变成榜首与榜末球队之间的对决。</description><ns0:encoded>昔日为英超冠军争得“你死我活”的阿申纳（Arsenal）和曼联（Manchester United），如今前者为卫冕而战，后者却得为保级苦苦挣扎。两队新加坡时间星期一（12月21日）凌晨在酋长球场的交锋，甚至可能变成榜首与榜末球队之间的对决。</ns0:encoded></item><item><title>中国本土消费品牌崛起 西方奢侈品大牌备感压力</title><link>https://www.zaobao.com.sg/finance/china/story20261219-10179292</link><guid isPermaLink="true">https://www.zaobao.com.sg/finance/china/story20261219-10179292</guid><pubDate>Sat, 19 Dec 2026 20:37:00 +0000</pubDate><category>最新</category><description>（上海综合讯）中国品牌在智能手机、电动车等领域进展显著，时尚奢侈品被认为是西方品牌仍占主导的最后几个阵地之一。但这一领域的中国品牌正在崛起，开始挑战西方奢侈品在中国市场地位不可撼动的认知。</description><ns0:encoded>（上海综合讯）中国品牌在智能手机、电动车等领域进展显著，时尚奢侈品被认为是西方品牌仍占主导的最后几个阵地之一。但这一领域的中国品牌正在崛起，开始挑战西方奢侈品在中国市场地位不可撼动的认知。</ns0:encoded></item><item><title>AI能取代总理吗？黄循财总理：AI无法取代人情味 人类始终比机器珍贵</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10179497</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10179497</guid><pubDate>Sat, 19 Dec 2026 20:35:00 +0000</pubDate><category>最新</category><description>人工智能走入各行各业，甚至衍生出AI主播等角色，那这个看似万能的科技能取代总理吗？
 
-不过，这封信指出，11月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉英伟达董事会代表，让黄仁勋回归不会构成国家安全风险。
+黄循财 总理星期六（12月19日）在个人社交媒体发布以“随你问”（Ask Me Anything）为主题的 视频 ，回应网民提出的这道问题：AI是否能取代总理？
 
-次日，英伟达便宣布黄仁勋回归的消息，并称董事会认定他是领导英伟达的合适人选，他的复职符合公司及股东的最大利益。
+黄总理说：“AI可以从多方面帮助人们，但我不认为AI可以取代总理，或者说不可以取代人情味，人类始终比机器更珍贵。”
 
-布克则在回信中表明，英伟达的回应只字未提美国总统特朗普，而特朗普本人曾声称是自己“促成了这笔交易”。
+那如果不当总理，他又会选择哪一行呢？黄总理回应另一道网民问题时说，他应该会留在公共服务部门，继续从事政策工作。但如果要选择不一样的跑道，他应该会往音乐的兴趣发展。
 
-特朗普曾力挺黄仁勋复职，此举招致国会两党议员不满。
+至于他如何松懈解压，黄循财回答网民时就例举阅读、听音乐或玩吉他这几种方式。
 
-布克要求与琼斯会面，并要求英伟达在1月3日之前回答17个问题，其中包括是否有官员曾暗示黄仁勋不会面临刑事责任。
+问及对2026年的交流活动感想时，黄总理表示很高兴能与来自各阶层的新加坡人见面，听大家分享个人故事，他也有机会尝试新事物。他更不忘为自己的社媒平台“打广告“，邀请公众通过平台留意他的贴文分享。
 
-黄仁勋已承认与黄乐有染，并坦承有英伟达晶片流入中国一事。不过，黄乐尚未受到刑事指控；北京方面否认她与中国情报机构有关。
+也有网民想知道总理的人生座右铭，他说: “持续学习，无论做什么都要力求进步，追求卓越。”
 
-超速国际印尼关联公司 特朗普政府列黑名单
+黄总理刚结束美国和加拿大访问行程，星期六（19日）至下星期二（22日）休假。副总理兼能源贸工部部长（贸易）颜金勇这段时间出任代总理。</description><ns0:encoded>人工智能走入各行各业，甚至衍生出AI主播等角色，那这个看似万能的科技能取代总理吗？
 
-黄乐曾任新加坡云计算公司超速国际（Megaspeed International）的高管。根据特朗普政府星期五发布的《联邦公报》，华盛顿将超速国际在印度尼西亚的关联公司，以及其他数十家企业，列入禁止购买先进AI晶片的黑名单。
+黄循财 总理星期六（12月19日）在个人社交媒体发布以“随你问”（Ask Me Anything）为主题的 视频 ，回应网民提出的这道问题：AI是否能取代总理？
 
-这项举措扩大美国对可能违反出口管制规定的企业采取的限制措施。
+黄总理说：“AI可以从多方面帮助人们，但我不认为AI可以取代总理，或者说不可以取代人情味，人类始终比机器更珍贵。”
 
-公告指出，上述措施针对超速国际印尼公司，以及位于约12个外国司法管辖区的企业，包括中国、新加坡、马来西亚和巴西。</description><ns0:encoded>英伟达董事会说，特朗普政府高层确认黄仁勋不构成国家安全风险后，英伟达才重新聘用他担任首席执行长。
+那如果不当总理，他又会选择哪一行呢？黄总理回应另一道网民问题时说，他应该会留在公共服务部门，继续从事政策工作。但如果要选择不一样的跑道，他应该会往音乐的兴趣发展。
 
-路透社报道，英伟达董事会在日期为12月16日的信件中，阐明这一情况。
+至于他如何松懈解压，黄循财回答网民时就例举阅读、听音乐或玩吉他这几种方式。
 
-黄仁勋因婚外情和出轨对象之一黄乐疑为中国间谍的丑闻，一度辞去英伟达首席执行长职务，但不久后官复原职。此事在人工智能（AI）产业界和美国政界引发震动。
+问及对2026年的交流活动感想时，黄总理表示很高兴能与来自各阶层的新加坡人见面，听大家分享个人故事，他也有机会尝试新事物。他更不忘为自己的社媒平台“打广告“，邀请公众通过平台留意他的贴文分享。
 
-英伟达目前面临联邦和州层面的调查。
+也有网民想知道总理的人生座右铭，他说: “持续学习，无论做什么都要力求进步，追求卓越。”
 
-上述信函写给美国民主党参议员布克（Cory Booker）。信中说，在11月12日至16日期间，英伟达部分董事会成员和代表曾就国家安全和经济安全问题，与多名高级官员沟通，其中包括国家情报总监克莱顿（Jay Clayton）和财政部长贝森特。
+黄总理刚结束美国和加拿大访问行程，星期六（19日）至下星期二（22日）休假。副总理兼能源贸工部部长（贸易）颜金勇这段时间出任代总理。</ns0:encoded></item><item><title>美参院外委会准主席：将彻查特朗普如何将美国卷入伊朗战争</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179507</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179507</guid><pubDate>Sat, 19 Dec 2026 20:31:00 +0000</pubDate><category>最新</category><description>即将出任美国参议院外交关系委员会主席的民主党参议员昆斯（Chris Coons）说，他上任后的首批行动之一，就是严厉彻查总统特朗普如何将国家卷入了与伊朗的战争中。</description><ns0:encoded>即将出任美国参议院外交关系委员会主席的民主党参议员昆斯（Chris Coons）说，他上任后的首批行动之一，就是严厉彻查总统特朗普如何将国家卷入了与伊朗的战争中。</ns0:encoded></item><item><title>首届东南亚围棋赛 新加坡首名职业棋手陈奕航封王</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10179212</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10179212</guid><pubDate>Sat, 19 Dec 2026 20:25:00 +0000</pubDate><category>最新</category><description>经过一日五轮的密集较量，16岁的新加坡首名围棋职业棋手陈奕航在“狮城内战”中战胜队友陈亦函，摘下首届“茅台杯”东南亚围棋锦标赛男子组冠军。</description><ns0:encoded>经过一日五轮的密集较量，16岁的新加坡首名围棋职业棋手陈奕航在“狮城内战”中战胜队友陈亦函，摘下首届“茅台杯”东南亚围棋锦标赛男子组冠军。</ns0:encoded></item><item><title>王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争</title><link>https://www.zaobao.com.sg/news/china/story20261219-10179522</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10179522</guid><pubDate>Sat, 19 Dec 2026 20:24:00 +0000</pubDate><category>最新</category><description>中共政治局委员、中国外交部长王毅在一场会议上，呼吁与会者要共筑保障人工智能（AI）安全的技术护栏，避免无节制的发展和竞争。</description><ns0:encoded>中共政治局委员、中国外交部长王毅在一场会议上，呼吁与会者要共筑保障人工智能（AI）安全的技术护栏，避免无节制的发展和竞争。</ns0:encoded></item><item><title>孕妇患癌须接受扫描治疗 中央医院采用AI技术降低辐射</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178400</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178400</guid><pubDate>Sat, 19 Dec 2026 20:19:00 +0000</pubDate><category>最新</category><description>一名孕妇确诊霍奇金淋巴瘤，须接受扫描确定癌症扩散范围。为减少胎儿接触辐射，新加坡中央医院医疗团队采用超低剂量扫描技术，并借助人工智能（AI）生成影像，将胎儿所受辐射剂量降低至国际低风险参考水平以下。</description><ns0:encoded>一名孕妇确诊霍奇金淋巴瘤，须接受扫描确定癌症扩散范围。为减少胎儿接触辐射，新加坡中央医院医疗团队采用超低剂量扫描技术，并借助人工智能（AI）生成影像，将胎儿所受辐射剂量降低至国际低风险参考水平以下。</ns0:encoded></item><item><title>建屋局收紧规定后 八轮预购组屋弃选率减半降至约19%</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178931</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178931</guid><pubDate>Sat, 19 Dec 2026 20:00:00 +0000</pubDate><category>最新</category><description>建屋发展局收紧弃选规定后，获邀选屋的预购组屋申请者中，约每五人就有一人最终没有订购单位。其中，约5%弃选者因特殊原因而获豁免被记弃选。</description><ns0:encoded>建屋发展局收紧弃选规定后，获邀选屋的预购组屋申请者中，约每五人就有一人最终没有订购单位。其中，约5%弃选者因特殊原因而获豁免被记弃选。</ns0:encoded></item><item><title>父陷危机后一改强硬作风 黄仁勋女儿展开魅力攻势</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179393</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179393</guid><pubDate>Sat, 19 Dec 2026 19:45:00 +0000</pubDate><category>最新</category><description>（华盛顿彭博电）美国晶片巨头英伟达首席执行黄仁勋经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。</description><ns0:encoded>（华盛顿彭博电）美国晶片巨头英伟达首席执行黄仁勋经历婚外情风波重返公众视野后，他的女儿黄敏珊也一改昔日强硬作风，以亲和姿态频频露面，协助父亲重塑声望，向外界传递“黄氏家族回归”的信号。</ns0:encoded></item><item><title>巴西拟发行更多人民币熊猫债 以扩大全球影响力</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178878</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178878</guid><pubDate>Sat, 19 Dec 2026 19:26:00 +0000</pubDate><category>最新</category><description>由总统卢拉领导的巴西政府计划明年在中国发行更多人民币熊猫债，寻求融资来源多元化，并强化巴西在国际债市的影响力。</description><ns0:encoded>由总统卢拉领导的巴西政府计划明年在中国发行更多人民币熊猫债，寻求融资来源多元化，并强化巴西在国际债市的影响力。</ns0:encoded></item><item><title>红糖班兰香气飘散牛车水 一家大小学搓汤圆迎冬至</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178986</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178986</guid><pubDate>Sat, 19 Dec 2026 19:24:00 +0000</pubDate><category>最新</category><description>冬至来临之际，牛车水商联会星期六（12月19日）在史密斯街主办庆祝活动。街道一早飘出阵阵班兰与红糖香，约80名老少齐聚一堂，动手制作传统汤圆。</description><ns0:encoded>冬至来临之际，牛车水商联会星期六（12月19日）在史密斯街主办庆祝活动。街道一早飘出阵阵班兰与红糖香，约80名老少齐聚一堂，动手制作传统汤圆。</ns0:encoded></item><item><title>澳洲又有两家零售商遭遇网袭</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179275</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179275</guid><pubDate>Sat, 19 Dec 2026 18:53:00 +0000</pubDate><category>最新</category><description>澳大利亚企业近期遭遇的一连串网络事件又添新的受害者。两家零售商Kmart和Aldi在星期六（12月19日）分别通报遭遇网络袭击，Kmart因袭击者获取客户资料而致歉，Aldi则披露事件影响了部分内部应用程序和供应商系统。</description><ns0:encoded>澳大利亚企业近期遭遇的一连串网络事件又添新的受害者。两家零售商Kmart和Aldi在星期六（12月19日）分别通报遭遇网络袭击，Kmart因袭击者获取客户资料而致歉，Aldi则披露事件影响了部分内部应用程序和供应商系统。</ns0:encoded></item><item><title>泽连斯基政敌扎卢日内 辞去乌克兰驻英大使职务</title><link>https://www.zaobao.com.sg/news/world/story20261219-10179178</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10179178</guid><pubDate>Sat, 19 Dec 2026 18:21:00 +0000</pubDate><category>最新</category><description>被视为能在未来选举中挑战乌克兰总统泽连斯基的扎卢日内（Valerii Zaluzhnyi），出人意料地辞去乌克兰驻英国大使职务，引发外界猜测他有意回国重振日渐下滑的民意支持率。</description><ns0:encoded>被视为能在未来选举中挑战乌克兰总统泽连斯基的扎卢日内（Valerii Zaluzhnyi），出人意料地辞去乌克兰驻英国大使职务，引发外界猜测他有意回国重振日渐下滑的民意支持率。</ns0:encoded></item><item><title>金价本周再跌近2% 随着假期来临更多人保持观望</title><link>https://www.zaobao.com.sg/finance/world/story20261219-10179139</link><guid isPermaLink="true">https://www.zaobao.com.sg/finance/world/story20261219-10179139</guid><pubDate>Sat, 19 Dec 2026 18:18:00 +0000</pubDate><category>最新</category><description>随着美国联邦储备局偏向鹰派的利率前景令投资者保持谨慎，美元和美国公债收益率双双走高使到国际金价在刚过去的一周交易受压再次下跌接近2％，收于每安士3700美元以下，并连续两周下跌。分析师如今已从多数看涨金价转为看法不一，在假期来临前，持观望态度者也增加。</description><ns0:encoded>随着美国联邦储备局偏向鹰派的利率前景令投资者保持谨慎，美元和美国公债收益率双双走高使到国际金价在刚过去的一周交易受压再次下跌接近2％，收于每安士3700美元以下，并连续两周下跌。分析师如今已从多数看涨金价转为看法不一，在假期来临前，持观望态度者也增加。</ns0:encoded></item><item><title>台陆委会报告指首例国安案引发言论自由担忧 澳门批造谣抹黑</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178643</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178643</guid><pubDate>Sat, 19 Dec 2026 18:15:00 +0000</pubDate><category>最新</category><description>台湾政府的大陆委员会星期五（12月18日）发布报告指出，前立法会议员区锦新被以国安罪行判刑，引发外界对澳门政治及言论自由存续的担忧。澳门官方指此言论是干预澳门司法，造谣抹黑。</description><ns0:encoded>台湾政府的大陆委员会星期五（12月18日）发布报告指出，前立法会议员区锦新被以国安罪行判刑，引发外界对澳门政治及言论自由存续的担忧。澳门官方指此言论是干预澳门司法，造谣抹黑。</ns0:encoded></item><item><title>英伟达扩大出口管制范围 要求AI云端商审查“客户的客户”</title><link>https://www.zaobao.com.sg/news/world/story20261219-10178879</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10178879</guid><pubDate>Sat, 19 Dec 2026 18:08:00 +0000</pubDate><category>最新</category><description>（华盛顿综合电）人工智能（AI）晶片巨头英伟达正着手扩大出口管制合规计划的覆盖范围，要求新兴云服务商审查那些可以获取直接客户下游算力的企业，并在英伟达要求时提供审查纪录。</description><ns0:encoded>（华盛顿综合电）人工智能（AI）晶片巨头英伟达正着手扩大出口管制合规计划的覆盖范围，要求新兴云服务商审查那些可以获取直接客户下游算力的企业，并在英伟达要求时提供审查纪录。</ns0:encoded></item><item><title>台经济部：被列入美出口管制清单部分实体被地检署起诉</title><link>https://www.zaobao.com.sg/news/china/story20261219-10179068</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10179068</guid><pubDate>Sat, 19 Dec 2026 17:46:00 +0000</pubDate><category>最新</category><description>美国将12个台湾实体列入实体清单，台湾经济部回应时说，部分实体已因相关案件被台湾地检署起诉，台美两地将持续合作共同打击违规转运。</description><ns0:encoded>美国将12个台湾实体列入实体清单，台湾经济部回应时说，部分实体已因相关案件被台湾地检署起诉，台美两地将持续合作共同打击违规转运。</ns0:encoded></item><item><title>马国再上调网安威胁至警戒级 电子支付单笔限1万令吉</title><link>https://www.zaobao.com.sg/news/sea/story20261219-10178867</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sea/story20261219-10178867</guid><pubDate>Sat, 19 Dec 2026 17:34:00 +0000</pubDate><category>最新</category><description>（吉隆坡综合讯）马来西亚政府决定将国家网络安全威胁级别，从目前的中度水平上调至警戒水平，新等级从12月24日起生效。</description><ns0:encoded>（吉隆坡综合讯）马来西亚政府决定将国家网络安全威胁级别，从目前的中度水平上调至警戒水平，新等级从12月24日起生效。</ns0:encoded></item><item><title>中国12年来首次不派部长级官员参加中日韩环境部长会议</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178462</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178462</guid><pubDate>Sat, 19 Dec 2026 17:09:00 +0000</pubDate><category>最新</category><description>中日韩环境部长会议今、明两天在日本举行，日本官方透露，中国将派司级官员参会。这是中国自2014年以来首次不派部长级官员与会。</description><ns0:encoded>中日韩环境部长会议今、明两天在日本举行，日本官方透露，中国将派司级官员参会。这是中国自2014年以来首次不派部长级官员与会。</ns0:encoded></item><item><title>越捷摆脱租赁纠纷 两周内将接收14架新客机</title><link>https://www.zaobao.com.sg/news/sea/story20261219-10178908</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sea/story20261219-10178908</guid><pubDate>Sat, 19 Dec 2026 17:05:00 +0000</pubDate><category>最新</category><description>越南廉价航空公司越捷航空（VietJet Aviation）将在未来两星期内，接收14架新客机，力图摆脱长期困扰其宏大扩张计划的租赁纠纷。</description><ns0:encoded>越南廉价航空公司越捷航空（VietJet Aviation）将在未来两星期内，接收14架新客机，力图摆脱长期困扰其宏大扩张计划的租赁纠纷。</ns0:encoded></item><item><title>借助AI每周预测未来四周疫情走势 当局及早掌握冠病流感传播风险</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10170661</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10170661</guid><pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate><category>最新</category><description>每逢岁末，出国旅游和聚会活动增多，也是呼吸道疾病的高发期。新加坡当局借助人工智能等技术，每周针对未来四周的冠病和流感走势作出内部预测，以便及早做好防疫准备。</description><ns0:encoded>每逢岁末，出国旅游和聚会活动增多，也是呼吸道疾病的高发期。新加坡当局借助人工智能等技术，每周针对未来四周的冠病和流感走势作出内部预测，以便及早做好防疫准备。</ns0:encoded></item><item><title>首次约会就该去小贩中心？关于红娘的五个奇葩问题</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10156815</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10156815</guid><pubDate>Sat, 19 Dec 2026 17:00:00 +0000</pubDate><category>最新</category><description>红娘，如今已不单单是帮单身男女牵红线，还要教人怎么谈恋爱。
 
-黄仁勋11月12日离任，英伟达董事会主席琼斯曾在11月17日表明，在独立调查尚未结束的情况下，公司无意让黄仁勋回归。
+离过婚，独自带过娃，但红娘林美娜依旧相信爱情。从设计交友应用开始，后来转做一对一配对服务，她面对形形色色的单身男女，遇过哪些让人哭笑不得的择偶要求？
 
-贝森特还在11月15日声称，英伟达需要从公司外部寻找新的首席执行长。
+本期《五个奇葩问题》系列，通过问红娘，了解关于新加坡婚恋的那些事。</description><ns0:encoded>红娘，如今已不单单是帮单身男女牵红线，还要教人怎么谈恋爱。
 
-不过，这封信指出，11月22日，副总统万斯的国家安全顾问西姆斯（Cliff Sims）告诉英伟达董事会代表，让黄仁勋回归不会构成国家安全风险。
+离过婚，独自带过娃，但红娘林美娜依旧相信爱情。从设计交友应用开始，后来转做一对一配对服务，她面对形形色色的单身男女，遇过哪些让人哭笑不得的择偶要求？
 
-次日，英伟达便宣布黄仁勋回归的消息，并称董事会认定他是领导英伟达的合适人选，他的复职符合公司及股东的最大利益。
-
-布克则在回信中表明，英伟达的回应只字未提美国总统特朗普，而特朗普本人曾声称是自己“促成了这笔交易”。
-
-特朗普曾力挺黄仁勋复职，此举招致国会两党议员不满。
-
-布克要求与琼斯会面，并要求英伟达在1月3日之前回答17个问题，其中包括是否有官员曾暗示黄仁勋不会面临刑事责任。
-
-黄仁勋已承认与黄乐有染，并坦承有英伟达晶片流入中国一事。不过，黄乐尚未受到刑事指控；北京方面否认她与中国情报机构有关。
-
-超速国际印尼关联公司 特朗普政府列黑名单
-
-黄乐曾任新加坡云计算公司超速国际（Megaspeed International）的高管。根据特朗普政府星期五发布的《联邦公报》，华盛顿将超速国际在印度尼西亚的关联公司，以及其他数十家企业，列入禁止购买先进AI晶片的黑名单。
-
-这项举措扩大美国对可能违反出口管制规定的企业采取的限制措施。
-
-公告指出，上述措施针对超速国际印尼公司，以及位于约12个外国司法管辖区的企业，包括中国、新加坡、马来西亚和巴西。</ns0:encoded></item><item><title>Seedly系统遭入侵 用户财务户头和个人资料外泄</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10177427</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10177427</guid><pubDate>Sat, 19 Dec 2026 10:04:00 +0000</pubDate><category>新加坡</category><description>理财平台Seedly的系统遭入侵，用户的姓名、电邮、电话号码，以及此前通过平台连接的银行和保险账户资料外泄。</description><ns0:encoded>理财平台Seedly的系统遭入侵，用户的姓名、电邮、电话号码，以及此前通过平台连接的银行和保险账户资料外泄。</ns0:encoded></item><item><title>卖票竟遭盗票 骗子冒充买家骗共享屏幕盗BTS门票</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10177419</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10177419</guid><pubDate>Sat, 19 Dec 2026 09:41:00 +0000</pubDate><category>新加坡</category><description>演唱会门票诈骗出现新目标：过去受害者多为购票歌迷，如今持票卖家也成了骗子下手对象。
-
-至少五起诈骗案损失5000元
-
-新加坡警察部队 星期六（12月19日）凌晨发文告说，自12月7日以来，警方已接获至少五起涉及韩国男团 防弹少年团（BTS） 演唱会门票的这类诈骗案，损失总额至少5000元。
-
-根据警方公布的对话截图，一名骗子以安全为由要求卖家与他通话，两人随后进行长达九分钟的视频通话。卖家过后尝试联系对方，询问有关见面的细节，却未获回复。
-
-另一张截图显示，受害者原本持有星期天（20日）晚上7时在国家体育场举行的BTS《ARIRANG》世界巡回演唱会门票，但门票状态已显示为“已转移”（Transferred）。
-
-《联合早报》早前报道 ，BTS演唱会尚未开唱，警方已接获至少188起涉及演唱会门票销售的诈骗案，损失金额至少17万5000元。除了有意购票的歌迷，手握门票的卖家也成了骗子下手的对象。
-
-无论卖家开出的价格多么吸引人，公众都不应向未经核实的卖家购买门票，而应通过获授权的票务代理商购票。公众若怀疑自己遇到诈骗，可拨打24小时防诈骗热线1799查询，也可通过ScamShield防诈骗应用查证可疑的电话号码、信息及网站链接。</description><ns0:encoded>演唱会门票诈骗出现新目标：过去受害者多为购票歌迷，如今持票卖家也成了骗子下手对象。
-
-至少五起诈骗案损失5000元
-
-新加坡警察部队 星期六（12月19日）凌晨发文告说，自12月7日以来，警方已接获至少五起涉及韩国男团 防弹少年团（BTS） 演唱会门票的这类诈骗案，损失总额至少5000元。
-
-根据警方公布的对话截图，一名骗子以安全为由要求卖家与他通话，两人随后进行长达九分钟的视频通话。卖家过后尝试联系对方，询问有关见面的细节，却未获回复。
-
-另一张截图显示，受害者原本持有星期天（20日）晚上7时在国家体育场举行的BTS《ARIRANG》世界巡回演唱会门票，但门票状态已显示为“已转移”（Transferred）。
-
-《联合早报》早前报道 ，BTS演唱会尚未开唱，警方已接获至少188起涉及演唱会门票销售的诈骗案，损失金额至少17万5000元。除了有意购票的歌迷，手握门票的卖家也成了骗子下手的对象。
-
-无论卖家开出的价格多么吸引人，公众都不应向未经核实的卖家购买门票，而应通过获授权的票务代理商购票。公众若怀疑自己遇到诈骗，可拨打24小时防诈骗热线1799查询，也可通过ScamShield防诈骗应用查证可疑的电话号码、信息及网站链接。</ns0:encoded></item><item><title>古特雷斯继任者仍未确定 安理会拟选联合国“看守”秘书长</title><link>https://www.zaobao.com.sg/news/world/story20261219-10177266</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10177266</guid><pubDate>Sat, 19 Dec 2026 09:26:00 +0000</pubDate><category>最新</category><description>据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。</description><ns0:encoded>据资深外交官透露，联合国安全理事会成员国未能就新任联合国秘书长人选达成共识，现已决定推选一名“看守”秘书长来主持联合国工作。</ns0:encoded></item><item><title>特朗普将台湾制造晶片称为“中国制造”</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177354</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177354</guid><pubDate>Sat, 19 Dec 2026 09:06:00 +0000</pubDate><category>中国</category><description>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为“中国制造”。
-
-综合法新社和彭博社报道，特朗普在佛罗里达州住所告诉记者，晶片是在中国制造的，并多次重复这一说法。他当时是在回应有关美国对半导体实施出口限制的问题。
-
-特朗普说：“这些晶片是在大家都在谈论的那个地方制造的。确切地说，它们是在台湾制造的。它们是在中国制造的。”
-
-彭博社将之解读为，特朗普将中国大陆称为全球半导体制造中心。彭博社认为，此举是对台湾作为全球晶片制造枢纽这一声誉的隐性打击。
-
-特朗普也说：“大家都以为晶片是我们生产的。我们几乎不生产任何晶片，这都是过去历任总统推行愚蠢政策所致。”
-
-彭博社称，特朗普的上述言论无疑会让台湾官员感到不安，这些官员早前对于特朗普近期与中国大陆国家主席习近平的接触，以及中国大陆发布关于两人晚宴的新闻稿，提出批评。
-
-据新华社报道，特朗普在当地时间星期二（15日）举行的晚宴上“表示美方对台政策不变，不支持台湾地区领导人的想法和举动”。
-
-美国尚未发布关于上述晚宴的新闻稿，但美国国务院官员星期五（18日）在声明中说：“我们无意披露总统私下的谈话内容，但中国外交部转述的那番话并不准确。”美国国务院也强调，美国的对台政策没有改变。
-
-台湾外交部曾在星期三（16日）发表声明，批评“北京一如往常的认知操作，又再次刻意扭曲事实，企图借此误导国际社会有关美国对台政策的认知”，并强调台方与美方始终保持紧密联系，完整掌握状况，稳定推进台美关系。
-
-台湾陆委会副主委沈有忠在星期五指北京没有准确呈现习特会中对于台湾议题的谈话，甚至出现过度超译或扭曲的情况，单方面宣传对台既定立场，“企图影响美国对台政策”。</description><ns0:encoded>美国总统特朗普星期五（12月18日）将台湾制造的晶片称为“中国制造”。
-
-综合法新社和彭博社报道，特朗普在佛罗里达州住所告诉记者，晶片是在中国制造的，并多次重复这一说法。他当时是在回应有关美国对半导体实施出口限制的问题。
-
-特朗普说：“这些晶片是在大家都在谈论的那个地方制造的。确切地说，它们是在台湾制造的。它们是在中国制造的。”
-
-彭博社将之解读为，特朗普将中国大陆称为全球半导体制造中心。彭博社认为，此举是对台湾作为全球晶片制造枢纽这一声誉的隐性打击。
-
-特朗普也说：“大家都以为晶片是我们生产的。我们几乎不生产任何晶片，这都是过去历任总统推行愚蠢政策所致。”
-
-彭博社称，特朗普的上述言论无疑会让台湾官员感到不安，这些官员早前对于特朗普近期与中国大陆国家主席习近平的接触，以及中国大陆发布关于两人晚宴的新闻稿，提出批评。
-
-据新华社报道，特朗普在当地时间星期二（15日）举行的晚宴上“表示美方对台政策不变，不支持台湾地区领导人的想法和举动”。
-
-美国尚未发布关于上述晚宴的新闻稿，但美国国务院官员星期五（18日）在声明中说：“我们无意披露总统私下的谈话内容，但中国外交部转述的那番话并不准确。”美国国务院也强调，美国的对台政策没有改变。
-
-台湾外交部曾在星期三（16日）发表声明，批评“北京一如往常的认知操作，又再次刻意扭曲事实，企图借此误导国际社会有关美国对台政策的认知”，并强调台方与美方始终保持紧密联系，完整掌握状况，稳定推进台美关系。
-
-台湾陆委会副主委沈有忠在星期五指北京没有准确呈现习特会中对于台湾议题的谈话，甚至出现过度超译或扭曲的情况，单方面宣传对台既定立场，“企图影响美国对台政策”。</ns0:encoded></item><item><title>舒默：为AI设置“护栏”是美参院民主党优先议程</title><link>https://www.zaobao.com.sg/news/world/story20261219-10177251</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10177251</guid><pubDate>Sat, 19 Dec 2026 08:53:00 +0000</pubDate><category>最新</category><description>美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。</description><ns0:encoded>美国参议院候任多数党领袖舒默说，即将重掌国会的民主党会把为人工智能（AI）设置“护栏”列为最高优先事项。</ns0:encoded></item><item><title>日本修订安保三文件 中国促遏日再军事化图谋</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177289</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177289</guid><pubDate>Sat, 19 Dec 2026 08:17:00 +0000</pubDate><category>中国</category><description>日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。</description><ns0:encoded>日本修订安保三文件后，中国批评相关文件炒作“中国威胁”，对此强烈不满、坚决反对，已向日方提出严正交涉，并敦促各方遏止日本再军事化图谋。</ns0:encoded></item><item><title>法国政府2027年社保和国家预算案获国会通过</title><link>https://www.zaobao.com.sg/news/world/story20261219-10177228</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/world/story20261219-10177228</guid><pubDate>Sat, 19 Dec 2026 08:15:00 +0000</pubDate><category>最新</category><description>法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
-
-综合法新社和新华社报道，法国国会星期五（12月18日）晚间宣布，否决部分议员就社会保障预算和国家预算问题提出的四项不信任动议，2027年社保和国家预算案在国会层面最终获得通过。
-
-这也意味着，总理勒科尔尼领导的少数派政府会在大选前继续履职。
-
-政府此前利用宪法中一项特殊条款，未经辩论就强行通过这份预算，随之引发极左政党提出不信任动议。
-
-不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
-
-自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
-
-每次启动宪法机制，都招致极左派和社会党提出不信任动议，使政府共经受14次不信任动议考验。
-
-马克龙曾在2024年决定提前举行立法选举，原本想以此阻止极右翼势力的扩张，但最终适得其反，导致出现悬浮议会，少数派政府因此受极右翼政党国民联盟摆布。
-
-不过，国民联盟认为自己已在预算谈判中取得多项成果，因此无须弹劾政府，也就没有继续在国会中施压。
-
-据法国媒体报道，为换取国民联盟在不信任投票中放行，勒科尔尼政府在编制预算时对国民联盟作出养老金等方面的让步。
-
-国民联盟领导人、法国极右翼领袖勒庞早前称：“一项糟糕的预算胜过没有预算。”
-
-勒庞着眼于明年大选，目前在民调中领先。
-
-据法媒报道，2027年社会保障预算案和国家预算案最终通过后，会提交宪法委员会审查，可能在12月31日前正式颁布。
-
-法国是欧元区第二大经济体，但近年来面临日益严峻的公共财政压力，亟须削减财政赤字。
-
-法国公共债务目前已占国内生产总值（GDP）的 120%左右，位于欧元区最高水平之列，且远高于欧盟60%的上限。
-
-近几个月，法国还爆发全国范围抗议活动，示威者抗议生活费飙升，要求政府增加教育支出。</description><ns0:encoded>法国国会在总统大选逼近之际通过2027年国家预算案，这是总统马克龙任期内的最后一份国家预算。
-
-综合法新社和新华社报道，法国国会星期五（12月18日）晚间宣布，否决部分议员就社会保障预算和国家预算问题提出的四项不信任动议，2027年社保和国家预算案在国会层面最终获得通过。
-
-这也意味着，总理勒科尔尼领导的少数派政府会在大选前继续履职。
-
-政府此前利用宪法中一项特殊条款，未经辩论就强行通过这份预算，随之引发极左政党提出不信任动议。
-
-不过，由于其他反对党决定不推翻政府，并强制举行新的选举，四项不信任动议所获支持均未达到法定多数。
-
-自12月8日起，勒科尔尼政府共七次援引法国宪法相关条款，绕过国会表决，分批通过两项预算案相关文本。
-
-每次启动宪法机制，都招致极左派和社会党提出不信任动议，使政府共经受14次不信任动议考验。
-
-马克龙曾在2024年决定提前举行立法选举，原本想以此阻止极右翼势力的扩张，但最终适得其反，导致出现悬浮议会，少数派政府因此受极右翼政党国民联盟摆布。
-
-不过，国民联盟认为自己已在预算谈判中取得多项成果，因此无须弹劾政府，也就没有继续在国会中施压。
-
-据法国媒体报道，为换取国民联盟在不信任投票中放行，勒科尔尼政府在编制预算时对国民联盟作出养老金等方面的让步。
-
-国民联盟领导人、法国极右翼领袖勒庞早前称：“一项糟糕的预算胜过没有预算。”
-
-勒庞着眼于明年大选，目前在民调中领先。
-
-据法媒报道，2027年社会保障预算案和国家预算案最终通过后，会提交宪法委员会审查，可能在12月31日前正式颁布。
-
-法国是欧元区第二大经济体，但近年来面临日益严峻的公共财政压力，亟须削减财政赤字。
-
-法国公共债务目前已占国内生产总值（GDP）的 120%左右，位于欧元区最高水平之列，且远高于欧盟60%的上限。
-
-近几个月，法国还爆发全国范围抗议活动，示威者抗议生活费飙升，要求政府增加教育支出。</ns0:encoded></item><item><title>æé½å¥¥å¤§èå·©åºæç²æ¦é¦ å½ç±³ç§¯åæ¦ç´§è¿½å ¶å</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178241</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178241</guid><pubDate>Sat, 19 Dec 2026 08:11:34 +0000</pubDate><category>最新</category><description>ï¼å¼ç½è¥¿è¯ºå ç»¼åçµï¼ç½é¦æï¼Rovellaï¼ä¸ååºæ¢ å¼äºåº¦ï¼å¸®å©æç²é¢å¤´ç¾æé½å¥¥ï¼Lazioï¼å¨æ°å å¡æ¶é´ææå ­ï¼12æ19æ¥ï¼åæ¨ä»¥6æ¯2å¤§èå¼ç½è¥¿è¯ºå ï¼Frosinoneï¼ï¼å¸¦çèå©è¿å ¥å£è¯å¬æ­æã</description><ns0:encoded>ï¼å¼ç½è¥¿è¯ºå ç»¼åçµï¼ç½é¦æï¼Rovellaï¼ä¸ååºæ¢ å¼äºåº¦ï¼å¸®å©æç²é¢å¤´ç¾æé½å¥¥ï¼Lazioï¼å¨æ°å å¡æ¶é´ææå ­ï¼12æ19æ¥ï¼åæ¨ä»¥6æ¯2å¤§èå¼ç½è¥¿è¯ºå ï¼Frosinoneï¼ï¼å¸¦çèå©è¿å ¥å£è¯å¬æ­æã</ns0:encoded></item><item><title>乌鲁木齐出现三名中东呼吸综合征患者一人死亡</title><link>https://www.zaobao.com.sg/news/china/story20261219-10177234</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10177234</guid><pubDate>Sat, 19 Dec 2026 07:24:00 +0000</pubDate><category>中国</category><description>中国新疆乌鲁木齐出现三名中东呼吸综合征患者，其中一人死亡。
-
-据乌鲁木齐市政府网站消息，乌鲁木齐市疾病预防控制中心星期五（12月18日）发布通报称，11月30日起，乌鲁木齐先后发现三名原因不明肺炎患者，其样本经实验室检测，送中国疾控中心复核，由国家、自治区、乌鲁木齐市专家组诊断，12月17日确诊为中东呼吸综合征。
-
-通报列明三名病例的情况，病例一为54岁男子，因肺部感染住院治疗，已临床治愈。病例二是79岁女子，因肺部重症感染住院治疗，患有自身免疫性肝病、冠心病、慢性阻塞性肺病等严重基础性疾病，出现多种严重并发症，经抢救无效死亡。病例三为83岁女子，因肺部重症感染住院治疗，目前病情有所好转。
-
-乌鲁木齐市于11月30日起全面排查风险、强化监测评估、开展流行病学调查、落实预检分诊等工作，截至目前无新增病例，所有密切接触者健康监测均无异常。
-
-中东呼吸综合征是由中东呼吸综合征冠状病毒引起的呼吸道疾病。世界卫生组织等发布的公开资料显示，2012年首次在沙特阿拉伯被确认，至今全球已有20多个国家报告2600余例实验室确诊病例。</description><ns0:encoded>中国新疆乌鲁木齐出现三名中东呼吸综合征患者，其中一人死亡。
-
-据乌鲁木齐市政府网站消息，乌鲁木齐市疾病预防控制中心星期五（12月18日）发布通报称，11月30日起，乌鲁木齐先后发现三名原因不明肺炎患者，其样本经实验室检测，送中国疾控中心复核，由国家、自治区、乌鲁木齐市专家组诊断，12月17日确诊为中东呼吸综合征。
-
-通报列明三名病例的情况，病例一为54岁男子，因肺部感染住院治疗，已临床治愈。病例二是79岁女子，因肺部重症感染住院治疗，患有自身免疫性肝病、冠心病、慢性阻塞性肺病等严重基础性疾病，出现多种严重并发症，经抢救无效死亡。病例三为83岁女子，因肺部重症感染住院治疗，目前病情有所好转。
-
-乌鲁木齐市于11月30日起全面排查风险、强化监测评估、开展流行病学调查、落实预检分诊等工作，截至目前无新增病例，所有密切接触者健康监测均无异常。
-
-中东呼吸综合征是由中东呼吸综合征冠状病毒引起的呼吸道疾病。世界卫生组织等发布的公开资料显示，2012年首次在沙特阿拉伯被确认，至今全球已有20多个国家报告2600余例实验室确诊病例。</ns0:encoded></item><item><title>吕爱丽：从“鸡排博士”到溪谷高材生</title><link>https://www.zaobao.com.sg/news/china/story20261219-10176165</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10176165</guid><pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate><category>中国</category><description>一名台大电机系高材生放弃科技业的高薪前景，搬到台东山林。当昔日同窗在新竹科学园区或美国硅谷（台湾称矽谷）发展时，他却在溪谷旁过着种菜、捕鱼的简朴生活。</description><ns0:encoded>一名台大电机系高材生放弃科技业的高薪前景，搬到台东山林。当昔日同窗在新竹科学园区或美国硅谷（台湾称矽谷）发展时，他却在溪谷旁过着种菜、捕鱼的简朴生活。</ns0:encoded></item><item><title>新闻人间：王菲能否唱回那个年代？</title><link>https://www.zaobao.com.sg/news/china/story20261219-10170104</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10170104</guid><pubDate>Sat, 19 Dec 2026 05:00:00 +0000</pubDate><category>中国</category><description>几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。</description><ns0:encoded>几乎没有任何预告，中国知名歌手王菲星期二（12月15日）推出迷你专辑《是名王菲》，相关话题迅速登上微博热搜，专辑也在多个国家和地区的iTunes专辑榜登顶。这是她自2003年以来发行的首张专辑。</ns0:encoded></item><item><title>北海道东部海域发生7.2级地震 在函馆和札幌的新加坡人有震感</title><link>https://www.zaobao.com.sg/news/singapore/story20261218-10176696</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261218-10176696</guid><pubDate>Fri, 18 Dec 2026 23:54:00 +0000</pubDate><category>新加坡</category><description>日本北海道东部海域星期五（12月18日）晚上发生7.2级地震，在日本的新加坡人纷纷在社交媒体上报平安，不少人表示感受到震感，新加坡驻东京大使馆提醒在日本的国人密切留意最新预警信息。</description><ns0:encoded>日本北海道东部海域星期五（12月18日）晚上发生7.2级地震，在日本的新加坡人纷纷在社交媒体上报平安，不少人表示感受到震感，新加坡驻东京大使馆提醒在日本的国人密切留意最新预警信息。</ns0:encoded></item></channel></rss>
+本期《五个奇葩问题》系列，通过问红娘，了解关于新加坡婚恋的那些事。</ns0:encoded></item><item><title>新疆发现中东呼吸综合征病例 台官方吁赴当地遵守一般预防措施</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178914</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178914</guid><pubDate>Sat, 19 Dec 2026 16:57:00 +0000</pubDate><category>最新</category><description>新疆乌鲁木齐市发现三例中东呼吸综合征病例，台湾疾病管制署对此促请前往新疆的台湾民众，遵守一般预防措施，加强个人防护。</description><ns0:encoded>新疆乌鲁木齐市发现三例中东呼吸综合征病例，台湾疾病管制署对此促请前往新疆的台湾民众，遵守一般预防措施，加强个人防护。</ns0:encoded></item><item><title>凯尔特人豪取NBA八连胜 马刺不敌公牛六连胜告终</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178717</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178717</guid><pubDate>Sat, 19 Dec 2026 16:30:00 +0000</pubDate><category>最新</category><description>（波士顿综合电）塔图姆（Tatum）独得35分，率领波士顿凯尔特人（Boston Celtics）新加坡时间星期六（12月19日）在美国职业篮球赛（NBA）以144比129大胜犹他爵士（Utah Jazz），豪取八连胜。</description><ns0:encoded>（波士顿综合电）塔图姆（Tatum）独得35分，率领波士顿凯尔特人（Boston Celtics）新加坡时间星期六（12月19日）在美国职业篮球赛（NBA）以144比129大胜犹他爵士（Utah Jazz），豪取八连胜。</ns0:encoded></item><item><title>台外交部：与美加强沟通 促进对台湾供应链贡献的了解</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178752</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178752</guid><pubDate>Sat, 19 Dec 2026 16:16:00 +0000</pubDate><category>最新</category><description>美国总统特朗普将台湾制造的晶片称为“中国制造”，台湾外交部对此说，将持续与美国及理念相近国家加强沟通，“促进各方对台湾在高科技产业供应链贡献的正确了解”。</description><ns0:encoded>美国总统特朗普将台湾制造的晶片称为“中国制造”，台湾外交部对此说，将持续与美国及理念相近国家加强沟通，“促进各方对台湾在高科技产业供应链贡献的正确了解”。</ns0:encoded></item><item><title>三天内两涉偷衣 七旬妇助警调查</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178671</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178671</guid><pubDate>Sat, 19 Dec 2026 15:56:00 +0000</pubDate><category>最新</category><description>七旬妇疑在宏茂桥坊偷走一件价值35元的衣服，两天后又出现在同一摊位，遭店员当面对质。店员指妇女起初矢口否认，直到看了闭路电视画面才认账。警方到场调查。</description><ns0:encoded>七旬妇疑在宏茂桥坊偷走一件价值35元的衣服，两天后又出现在同一摊位，遭店员当面对质。店员指妇女起初矢口否认，直到看了闭路电视画面才认账。警方到场调查。</ns0:encoded></item><item><title>输球后凌晨伦敦泡夜店 波切蒂诺：已约谈拉什福德</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178438</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178438</guid><pubDate>Sat, 19 Dec 2026 15:52:00 +0000</pubDate><category>最新</category><description>（曼彻斯特综合电）在曼联（Manchester United）前锋拉什福德（Marcus Rashford）于球队输给水晶宫（Crystal Palace）后被发现在伦敦夜间外出上夜店，主帅波切蒂诺（Pochettino）表示已经就此与他进行会谈。</description><ns0:encoded>（曼彻斯特综合电）在曼联（Manchester United）前锋拉什福德（Marcus Rashford）于球队输给水晶宫（Crystal Palace）后被发现在伦敦夜间外出上夜店，主帅波切蒂诺（Pochettino）表示已经就此与他进行会谈。</ns0:encoded></item><item><title>偷喝雇主两瓶威士忌 女佣被炒才东窗事发</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178632</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178632</guid><pubDate>Sat, 19 Dec 2026 15:50:00 +0000</pubDate><category>最新</category><description>女佣偷走雇主家里两瓶超过700元的威士忌，喝光一瓶，另一瓶喝一半藏书桌下，雇主解雇她时，才揭发威士忌被偷。</description><ns0:encoded>女佣偷走雇主家里两瓶超过700元的威士忌，喝光一瓶，另一瓶喝一半藏书桌下，雇主解雇她时，才揭发威士忌被偷。</ns0:encoded></item><item><title>45岁本地男子涉翻墙 闯入明才园民宅</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178621</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178621</guid><pubDate>Sat, 19 Dec 2026 15:46:00 +0000</pubDate><category>新加坡</category><description>45岁本地男子涉嫌翻墙闯入明才园民宅，企图破门行窃，被警方当场逮捕。警方强调，这起案件与武吉知马近期窃案无关。</description><ns0:encoded>45岁本地男子涉嫌翻墙闯入明才园民宅，企图破门行窃，被警方当场逮捕。警方强调，这起案件与武吉知马近期窃案无关。</ns0:encoded></item><item><title>疑因片中服饰设计灵感与达赖有关 好莱坞大片《沙丘3》中国首映礼取消</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178588</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178588</guid><pubDate>Sat, 19 Dec 2026 15:40:00 +0000</pubDate><category>最新</category><description>（北京／香港综合讯）好莱坞科幻史诗电影《沙丘3》原定下周在北京举行的中国首映礼宣布取消，在华上映计划也陷入不确定性。该片服装设计师此前在访谈中提到片中男主角服饰的设计灵感来源与西藏精神领袖达赖喇嘛有关。</description><ns0:encoded>（北京／香港综合讯）好莱坞科幻史诗电影《沙丘3》原定下周在北京举行的中国首映礼宣布取消，在华上映计划也陷入不确定性。该片服装设计师此前在访谈中提到片中男主角服饰的设计灵感来源与西藏精神领袖达赖喇嘛有关。</ns0:encoded></item><item><title>不满全美转播设付费门槛 美议员促国际足联交代Netflix世界杯交易</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178384</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178384</guid><pubDate>Sat, 19 Dec 2026 15:40:00 +0000</pubDate><category>最新</category><description>（洛杉矶路透电）三名美国国会议员星期六（12月19日）要求国际足联（FIFA）说明，为何将2030年和2034年男足世界杯的美国转播权，授予收费串流平台Netflix。</description><ns0:encoded>（洛杉矶路透电）三名美国国会议员星期六（12月19日）要求国际足联（FIFA）说明，为何将2030年和2034年男足世界杯的美国转播权，授予收费串流平台Netflix。</ns0:encoded></item><item><title>男子持长竿路边“收割”芒果 兀兰居民反应两极</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10176402</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10176402</guid><pubDate>Sat, 19 Dec 2026 15:21:00 +0000</pubDate><category>新加坡</category><description>一根三四米长的自制金属长竿伸向路边芒果树，男子在兀兰“收割”树上芒果，引来居民两极反应：有人笑称帮路人除隐患，有人质疑“不许采为何种”。市镇理事会提醒，擅自采摘公共区域果实属违法，园艺团队会在果实成熟后采摘分发给居民。</description><ns0:encoded>一根三四米长的自制金属长竿伸向路边芒果树，男子在兀兰“收割”树上芒果，引来居民两极反应：有人笑称帮路人除隐患，有人质疑“不许采为何种”。市镇理事会提醒，擅自采摘公共区域果实属违法，园艺团队会在果实成熟后采摘分发给居民。</ns0:encoded></item><item><title>拜仁德甲2比0击败不来梅 终结各赛事两连败欢度圣诞</title><link>https://www.zaobao.com.sg/news/sports/story20261219-10178371</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sports/story20261219-10178371</guid><pubDate>Sat, 19 Dec 2026 15:16:00 +0000</pubDate><category>最新</category><description>（慕尼黑路透电）凭借迪亚斯（Diaz）和乌帕梅卡诺（Upamecano）的进球，拜仁慕尼黑（Bayern Munich）新加坡时间星期六（12月19日）凌晨在德甲联赛主场以2比0击败威德不来梅（Werder Bremen），以一场胜利迎来冬歇期。</description><ns0:encoded>（慕尼黑路透电）凭借迪亚斯（Diaz）和乌帕梅卡诺（Upamecano）的进球，拜仁慕尼黑（Bayern Munich）新加坡时间星期六（12月19日）凌晨在德甲联赛主场以2比0击败威德不来梅（Werder Bremen），以一场胜利迎来冬歇期。</ns0:encoded></item><item><title>中国发布中外联合军事训练条例 加强与外军联演全流程管理</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178314</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178314</guid><pubDate>Sat, 19 Dec 2026 15:15:00 +0000</pubDate><category>中国</category><description>中国军方与外国军队经常举行联演联训，官方最新发布《中外联合军事训练条例》，重点围绕中外联合军事训练工作的筹划准备、组织实施等环节，规范程序方法，加强全流程管理。</description><ns0:encoded>中国军方与外国军队经常举行联演联训，官方最新发布《中外联合军事训练条例》，重点围绕中外联合军事训练工作的筹划准备、组织实施等环节，规范程序方法，加强全流程管理。</ns0:encoded></item><item><title>阿末扎希驳斥国阵巫统涉“戳穿屋顶”夺权 暗讽安华自乱阵脚推卸责任</title><link>https://www.zaobao.com.sg/news/sea/story20261219-10178397</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/sea/story20261219-10178397</guid><pubDate>Sat, 19 Dec 2026 14:53:00 +0000</pubDate><category>最新</category><description>（吉隆坡综合讯）马来西亚副首相兼巫统主席阿末扎希驳斥称，把国民阵线及巫统牵扯进企图推翻联邦政府的“戳穿屋顶”夺权行动毫无根据也毫无道理，并提醒政府主要领导人不应轻信未经核实的传言，否则只会自取其辱。</description><ns0:encoded>（吉隆坡综合讯）马来西亚副首相兼巫统主席阿末扎希驳斥称，把国民阵线及巫统牵扯进企图推翻联邦政府的“戳穿屋顶”夺权行动毫无根据也毫无道理，并提醒政府主要领导人不应轻信未经核实的传言，否则只会自取其辱。</ns0:encoded></item><item><title>榜鹅历史走道第二段开放 地下壁画封存百年记忆</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178076</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178076</guid><pubDate>Sat, 19 Dec 2026 14:45:00 +0000</pubDate><category>新加坡</category><description>新加坡最早的动物园之一，近百年前就坐落在今天的榜鹅数码园区内；孟加拉虎“阿帕伊”（Apay）踏过的土地，未来或许会留下机器人的“足迹”。昔日的旧榜鹅路陆续改造为历史步道，第二段走道开放的首个星期六，有不少公众步行或骑脚踏车来感受穿插在高楼间的绿意。</description><ns0:encoded>新加坡最早的动物园之一，近百年前就坐落在今天的榜鹅数码园区内；孟加拉虎“阿帕伊”（Apay）踏过的土地，未来或许会留下机器人的“足迹”。昔日的旧榜鹅路陆续改造为历史步道，第二段走道开放的首个星期六，有不少公众步行或骑脚踏车来感受穿插在高楼间的绿意。</ns0:encoded></item><item><title>港澳特首明起赴北京述职</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178369</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178369</guid><pubDate>Sat, 19 Dec 2026 14:41:00 +0000</pubDate><category>中国</category><description>香港特首李家超和澳门特首岑浩辉将从星期天（12月20日）起到北京述职。这将是李家超上任以来，第五次赴京述职。</description><ns0:encoded>香港特首李家超和澳门特首岑浩辉将从星期天（12月20日）起到北京述职。这将是李家超上任以来，第五次赴京述职。</ns0:encoded></item><item><title>疑遭“投放死老鼠” 小贩商会报警</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178364</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178364</guid><pubDate>Sat, 19 Dec 2026 14:40:00 +0000</pubDate><category>新加坡</category><description>小贩中心遭指控桌上有死老鼠，小贩商会调查闭路电视画面后，怀疑有人蓄意“投放死老鼠”，最终决定报警处理，以查明真相。</description><ns0:encoded>小贩中心遭指控桌上有死老鼠，小贩商会调查闭路电视画面后，怀疑有人蓄意“投放死老鼠”，最终决定报警处理，以查明真相。</ns0:encoded></item><item><title>盛港居民诉频被蚊叮咬 当局加强灭蚊见效</title><link>https://www.zaobao.com.sg/news/singapore/story20261219-10178339</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/singapore/story20261219-10178339</guid><pubDate>Sat, 19 Dec 2026 14:31:00 +0000</pubDate><category>新加坡</category><description>烟霾期间还饱受蚊虫叮咬之苦，不少盛港居民向议员大吐苦水，并猜测是否因附近施工所造成。议员受访时说，施工处并未发现蚊虫滋生，和各当局联手展开灭蚊行动后，情况已改善。</description><ns0:encoded>烟霾期间还饱受蚊虫叮咬之苦，不少盛港居民向议员大吐苦水，并猜测是否因附近施工所造成。议员受访时说，施工处并未发现蚊虫滋生，和各当局联手展开灭蚊行动后，情况已改善。</ns0:encoded></item><item><title>中汽协吁行业企业坚持长期主义 也请消费者信任企业</title><link>https://www.zaobao.com.sg/news/china/story20261219-10178296</link><guid isPermaLink="true">https://www.zaobao.com.sg/news/china/story20261219-10178296</guid><pubDate>Sat, 19 Dec 2026 14:31:00 +0000</pubDate><category>中国</category><description>中国高端汽车品牌尊界刹车踏板支架断裂事件官方调查结果出炉后，中国汽车工业协会呼吁行业企业坚持长期主义、安全为本的价值理念，也“请消费者放心，并信任我们的企业”。</description><ns0:encoded>中国高端汽车品牌尊界刹车踏板支架断裂事件官方调查结果出炉后，中国汽车工业协会呼吁行业企业坚持长期主义、安全为本的价值理念，也“请消费者放心，并信任我们的企业”。</ns0:encoded></item></channel></rss>
